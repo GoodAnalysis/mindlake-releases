@@ -3,6 +3,75 @@
     <channel>
         <title>Mindlake</title>
         <item>
+            <title>1.0.22</title>
+            <pubDate>Thu, 26 Nov 2026 23:45:16 +0000</pubDate>
+            <sparkle:version>144</sparkle:version>
+            <sparkle:shortVersionString>1.0.22</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>1.0.22 · Time of day in colour</h3>
+<h4>Changed</h4>
+<ul>
+<li><strong>Time of day in colour.</strong> The symbol after a note's date on your iPhone is green in the morning, yellow in the day and purple at night, drawn in the same style and size as the note type on the other side of the date.</li>
+</ul>
+<h3>1.0.21 · Task pills on your iPhone</h3>
+<h4>Added</h4>
+<ul>
+<li><strong>Task dates, priorities and names in your notes on iPhone.</strong> A task's due date shows as "today", "tomorrow", "Friday" or "3 Dec" in a pill coloured by how long you have, <code>!</code> <code>!!</code> <code>!!!</code> show in their colour, and @names show as the person's name in a pill. Tap a date for Today, Tomorrow, Weekend, Next week, another day you type, or No date; tap a name to change who it is or give it to no one. Type "tomorrow" or "by Friday" at the end of a task line and it lights up, then becomes the task's date when you move off the line.</li>
+</ul>
+<h3>1.0.20 · Morning, day or night</h3>
+<h4>Added</h4>
+<ul>
+<li><strong>Folder glyphs in your iPhone's notes list.</strong> Each note's folder under its title shows the folder's own glyph and colour, as the folder menu does.</li>
+<li><strong>Tap the date to tidy a note.</strong> On your iPhone, tap the date at the top of a note to hide its names and tags, and tap it again to bring them back. The ⋯ menu's Show Names and Show Tags follow along, and the choice holds for every note.</li>
+<li><strong>Morning, day or night at a glance.</strong> On your iPhone, the top of a note shows its date with a sunrise, sun or moon for the time of day, in place of the clock time.</li>
+<li><strong>Back up once a week.</strong> Settings ▸ General ▸ Backups has a How often choice, Every day or Every week. With weekly backups, the status line only says Overdue once a week's backup is missed.</li>
+<li><strong>Recordings stop when the meeting is over.</strong> Once a calendar meeting's end time has passed, MindLake listens for people talking, on the call or in the room, and stops the recording when nobody has spoken for 5 minutes. A meeting that runs over keeps recording for as long as anyone is talking. Any recording stops after an hour without speech, however noisy the room. The quiet end is cut off, the note says "Stopped automatically" and what happened, and the full recording stays on your Mac for 14 days. Change the wait or turn it off in Settings ▸ Audio ▸ Meeting end.</li>
+<li><strong>Names in a task look like its date.</strong> An @name on a task line in your notes shows as the person's name in a soft pill, with a dashed edge when MindLake is guessing and grey when it does not know who you mean. Hover it (or click it) for a small card: open them in Contacts, say yes to a guess, give the task to someone else (type to find them) or to no one.</li>
+</ul>
+<h3>1.0.19 · Priorities as marks</h3>
+<h4>Added</h4>
+<ul>
+<li><strong>New recordings take a tenth of the space.</strong> When a recording made on your Mac finishes transcribing, it's saved as a compressed file about a tenth the size, with both sides of a call kept, so it reaches your other devices quickly instead of stalling on the way. The original stays on that Mac for 14 days. Turn it off in Settings ▸ Transcripts ▸ Recordings.</li>
+<li><strong>Know when a recording hasn't reached iCloud.</strong> If a recording saved on your Mac still isn't in iCloud half an hour later, its note says "Not in iCloud" and MindLake can tell you, so you know your other devices can't get it yet.</li>
+<li><strong>Pick your site's highlight colour.</strong> Settings ▸ Publishing ▸ Look has a colour picker for the links, folder names and contents marker on your published site. Default goes back to each note's own highlight colour.</li>
+<li><strong>Hide "Published with MindLake".</strong> A switch in Settings ▸ Publishing ▸ Layout takes the line off the foot of every page of your site.</li>
+<li><strong>Hide your site's tagline.</strong> A switch in Settings ▸ Publishing ▸ Layout takes the tagline off the top of every page. Search engines and link previews still use it.</li>
+<li><strong>A colour and an icon for notes without a picture.</strong> On your site's front page, a note with no picture gets a soft gradient of its own and a note icon, or a lock if it needs a password. Settings ▸ Publishing ▸ Layout turns either off.</li>
+<li><strong>Rows or tiles, by folder or as one feed.</strong> Settings ▸ Publishing ▸ Layout now picks your front page's structure (Folders or Feed) and how each note shows (full-width Rows or Tiles) separately, so any mix works.</li>
+<li><strong>A sidebar in place of the top bar.</strong> Choose Sidebar under Navigation and your logo, name, search and folders move into a column at the left of every page. On a phone it opens from a menu button at the top left.</li>
+<li><strong>Task dates in your notes read as words.</strong> A task's due date shows as "today", "tomorrow", "Friday" or "3 Dec", coloured by how long you have: red for today, tomorrow and anything late, orange when it is close, shading to green further out. Type "tomorrow" or "by Friday" at the end of a task line and it lights up; move off the line and it becomes the task's date, fixed to that day, so tomorrow's "tomorrow" reads "today". Hover a date (or click it) for a small card: Today, Tomorrow, This weekend, Next week or No date, each showing its day, or type any day ("12 Dec", "in 3 weeks").</li>
+<li><strong>The ••• on a task line takes you to it in Tasks.</strong> One click opens the Tasks page with that task selected. Right-click the ••• for its quick actions.</li>
+<li><strong>Priority is exclamation marks.</strong> <code>!</code> is low, <code>!!</code> medium and <code>!!!</code> high, in the task bar on your Mac and iPhone and in a note's task lines, where they show in the priority's colour as you type. Typing <code>!</code> in the task bar offers the three. Tasks MindLake writes for you use them too, and older "p1" or arrow markers in your notes show as the marks.</li>
+</ul>
+<h4>Changed</h4>
+<ul>
+<li><strong>Your site's layout has its own section.</strong> Settings ▸ Publishing ▸ Layout shows the front page as two pictures to choose from, Folders or Feed, then the sidebar, On this page, the graph, dates and tags, each with a line saying what it does.</li>
+<li><strong>A tidier published site.</strong> The front page no longer repeats your site's name, search sits at the top right, the light and dark switch is in the footer, the sidebar slides in from the right with a menu button, and the feed shows each note's first picture at the left.</li>
+<li><strong>A quieter filter row on your feed.</strong> Folders are plain words with the chosen one softly filled, Tag and Sort are short words with an arrow, and the number of notes shows only once a reader narrows the list.</li>
+</ul>
+<h4>Fixed</h4>
+<ul>
+<li><strong>The chat's working line sits in line with the messages.</strong> The little lake beside "Thinking…" now starts at the same edge as the messages above it, with room before the words.</li>
+<li><strong>A note's length follows its recording when the recording is cut shorter.</strong> A recording trimmed after the fact kept its old length on the note, so a take cut from 7 hours to an hour still said 7 hours. The note now picks up the recording's real length.</li>
+<li><strong>On this page lists all your headings.</strong> A note written with top-level headings, such as a book, showed almost none of them in the panel beside it.</li>
+<li><strong>The caret follows playback again after you edit a transcript.</strong> Once you had typed a correction into any transcript, playing a recording moved the shading along but left the caret where it was, until you clicked the text. Pressing play now puts the caret back on the word being said.</li>
+</ul>
+<h3>1.0.18 · Glyphs on your iPhone</h3>
+<h4>Added</h4>
+<ul>
+<li><strong>Choose glyphs and colours on your iPhone.</strong> Give a folder or a tag its own glyph and colour from your iPhone, as you can on the Mac: tap a tag under a note's title, or open a folder or tag and use the ⋯ menu, then pick from Glyph &amp; Colour. Your choice shows at once and reaches your Macs with the vault, without undoing anything chosen on a Mac in the meantime.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake-1.0.22.zip" length="78183870" type="application/octet-stream" sparkle:edSignature="DFIdY0k6WFRym6A0tfHo6qFgbkIuVabCkiMWI0pIEHbaDGrDgMoNRnoMq5n3xHIlPq7nP6MiaR5e2GHKghclDg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake144-139.delta" sparkle:deltaFrom="139" length="7513770" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Pw+4B3E0ev8mFkGm1Fsit9VqzgzmHtdMF7kXoO99gQBZcy1YP/p2UZ8Gl84TRsoMlHJ6wc+bMJeSknFciH+GDA=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake144-138.delta" sparkle:deltaFrom="138" length="7684506" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ShMO+GTsjTMeUC1NZ8hxTI3m3YZCnRPIpKV3a+3+eekiDK5mm2FPYzXUg4AoLRYO4YG8WAX4sGSMir3/fkx4Dg=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake144-137.delta" sparkle:deltaFrom="137" length="8840358" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FiSGB1Lwn3GhO9mFMe6T79xsxogXHGAc3BPRI8Af73F6MDwFCc99AwdbANUCJTFmi75NEPo7UhzkhNRJd3DKBg=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake144-135.delta" sparkle:deltaFrom="135" length="9395838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="E8gjj3NQnR805a2C6GgNuLl8azjGUKmuVyf7o+ssuNI2eRNxTcZq41UoSEombyTC+XIbgE8GZ2IuUSsjbb5VAw=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake144-134.delta" sparkle:deltaFrom="134" length="9422274" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="J/pTd/cf9sSYKDY6n9KwNWkeku8zKb9PEujFT2cBNXJz1LzPVOnvFJohmZro+Z7WWJekM5Nz76zgf4BVsuUyDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.17</title>
             <pubDate>Thu, 26 Nov 2026 15:51:33 +0000</pubDate>
             <sparkle:version>139</sparkle:version>
@@ -79,41 +148,6 @@
                 <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake138-134.delta" sparkle:deltaFrom="134" length="8449486" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UTCu6clyJHpJvkVgZsMSqEjXMONVYCmqSVMjTvmjGgXLFTpP2Cca8o0rlvpVczK2x/Zzamd0PVAV/P7CnEgYBQ=="/>
                 <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake138-130.delta" sparkle:deltaFrom="130" length="8867002" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="b5pdXm9UfiNxg5fliO3ChJn/KbHagrBBgHzIb/l7U66pJ/YIeXpdPnsJ20XEt5DBHXFHbEzysYecGweP+GKtBA=="/>
                 <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake138-121.delta" sparkle:deltaFrom="121" length="9071790" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SNa0tFFNVc3N8GRIhLfw59F2V6PSrwwzQeSAxrepNpDdO4bkDpHZxWqFAXAhiK63s/FGIIqmRJAv/AkLKSHFAA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.15</title>
-            <description><![CDATA[<h3>1.0.15 · Try it straight away</h3>
-<h4>Changed</h4>
-<ul>
-<li><strong>Your free trial starts the moment you open MindLake.</strong> No email, no code and no card: the 14 days begin on their own, and the welcome no longer stops to ask you to sign in. You make an account only when you buy, or to use Sync and publishing.</li>
-<li><strong>Signing in to buy or start your trial looks the part.</strong> The email box and its button are now large and clear, in the same style as the price buttons, with one short line underneath, and the code you're emailed goes in a big box of its own. The welcome's sign-in step looks the same. When your licence is busy on other Macs, signing in moves it to this one in a single step.</li>
-</ul>
-<h3>1.0.14 · Glyphs and colours</h3>
-<h4>Added</h4>
-<ul>
-<li><strong>Glyphs and colours for folders and tags.</strong> Right-click a folder or tag in the sidebar and choose Glyph &amp; Colour to give it its own line glyph, from a searchable set grouped into writing, work, home, travel, nature and more, and one of twelve colours; None puts it back. It shows in the sidebar, in Settings ▸ Tags &amp; Folders, on a note's folder and tag chips and beside the page heading. It is kept in your vault, so your iPhone shows it too, in the folder and tag menus and on a note's tags; choosing one on the iPhone comes later.</li>
-</ul>
-<h4>Changed</h4>
-<ul>
-<li><strong>A new look for buying MindLake.</strong> When your free trial ends, or before it starts, MindLake's window now sits on the welcome's moving colours: the name large, what MindLake does in six short lines, and two big buttons, one for the licence and one for MindLake Cloud, with the price in your own currency. "Already bought? Sign In" sits underneath, and the long paragraphs are gone.</li>
-</ul>
-<h4>Fixed</h4>
-<ul>
-<li><strong>You can always buy MindLake.</strong> On a Mac with no licence, signed out, MindLake's window offered only a sign-in: Buy was greyed out, or not there at all once the trial had ended. Buy MindLake and Get MindLake Cloud now work signed out too: press one, sign in with your email, and the checkout opens straight after (unless that email already holds a licence, when MindLake simply opens).</li>
-</ul>
-]]></description>
-            <pubDate>Thu, 19 Nov 2026 22:08:01 +0000</pubDate>
-            <sparkle:version>137</sparkle:version>
-            <sparkle:shortVersionString>1.0.15</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake-1.0.15.zip" length="77298314" type="application/octet-stream" sparkle:edSignature="VKnM4gfv8HMJjWL9dTni0n1jzk0B4G7K8h2F9V5IqjEM6jRLq3oj06wOuFiU8low/R/QXKgaHqIOVxCQ+3MFAA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake137-135.delta" sparkle:deltaFrom="135" length="6888994" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LhEBsG2YMwqzymbca6vzwJTodhAa27ifvINNxdVUwp/qi34u3wlElb/rOY//jkyz6zprIOo1eQI/uLd3C3K3AQ=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake137-134.delta" sparkle:deltaFrom="134" length="6944670" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cMXuMi5yI6VKw5tqQuwydB+PnszjP3oCghIGYfcwIHw5fOS2YXhidfhKe7x3H1IVWuCzt/MygEVts62hJRU2Ag=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake137-130.delta" sparkle:deltaFrom="130" length="7570970" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="X1QVL6C0zWCAr648EKMl0750mMlNLZIUS1SsIQzG45iB4pE2uy40uIyExwMg+mjnao6L2RcyEqNZADikvt5iAw=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake137-121.delta" sparkle:deltaFrom="121" length="7925170" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pZSGnOWH2k7NBP21FAY0IfgLrJacAcTDBSE1xvBEc4LCoeUBlNxpnEYk7HU2DTcMKP3iQE4HxWMbHm+ch87BDw=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake137-120.delta" sparkle:deltaFrom="120" length="8032674" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KdRtTfmw8hZ+2rTaLJEHtWYAiR3uqv+hmRsDi5BK+S9b0ugGVS8Pxb4ctvvQrLxGZIHhKKJIJfs4Uo/ukXi6Ag=="/>
             </sparkle:deltas>
         </item>
     </channel>
