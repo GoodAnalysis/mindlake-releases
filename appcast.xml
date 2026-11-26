@@ -3,9 +3,39 @@
     <channel>
         <title>Mindlake</title>
         <item>
+            <title>1.0.17</title>
+            <pubDate>Thu, 26 Nov 2026 15:51:33 +0000</pubDate>
+            <sparkle:version>139</sparkle:version>
+            <sparkle:shortVersionString>1.0.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>1.0.17 · On every Mac</h3>
+<h4>Added</h4>
+<ul>
+<li><strong>See a page's address before you publish.</strong> The publish sheet shows where a note will go on the web, folder names and all. If you moved a published note to another folder, it says Update gives the page a new address and the old link stops working.</li>
+<li><strong>See how many of your notes are on the web.</strong> With a MindLake licence, the publish sheet says how many of your 3 notes are up, before you reach the limit rather than only when a publish is refused.</li>
+<li><strong>Mac updates say what's new.</strong> When MindLake offers an update on your Mac, the window now lists what changed in it.</li>
+</ul>
+<h4>Fixed</h4>
+<ul>
+<li><strong>The notch opens when you mean it.</strong> It opened the moment the pointer touched it, so moving across the menu bar opened it on the way. Now it opens once the pointer stops on it, or at once when you click it, and dragging something over it leaves it shut.</li>
+<li><strong>Every Mac knows what you have published.</strong> A note published from another Mac showed as not on the web there and opened on Public, so publishing it again could make a password page public. Now each Mac learns from your site what is up: the note shows as published, its sheet starts on how the page really is, Take Everything Down takes it down too, and locking or deleting the note takes its page down from any Mac.</li>
+<li><strong>The card text says what goes out.</strong> Left empty, a public page introduces itself with the note's summary, which for a recording is the meeting's write-up. The sheet now shows that line before you publish, so you can write your own instead.</li>
+<li><strong>Links work on password pages.</strong> Once unlocked, a password-protected page links to your public pages instead of showing its links in brackets.</li>
+<li><strong>Recordings made on your other Mac come across.</strong> A note recorded on one Mac showed "Syncing" on the other for good, with no length and no player, because the recording itself was never fetched. Opening the note now fetches its recording, and the player appears as soon as it arrives.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake-1.0.17.zip" length="77807290" type="application/octet-stream" sparkle:edSignature="LSH6nxMcX+3w1ht+3598NgHyykNp3qUqrAVDAXGtuyXrRY0QKIQ9bkNd7Q9U4GwwhQi0AxEThaaHrDBOKa24CA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake139-138.delta" sparkle:deltaFrom="138" length="6267074" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VNCn2WCcOViU6oO/egcU3J4bgK7Pp/lpGMGMpc/CZfwCQBPgNMU4Ty8viGZu1L6zT+QYQ3MNekpqA8x4+NpKAg=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake139-137.delta" sparkle:deltaFrom="137" length="7955890" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5xYS3dcoCowgZC9PNAoQiX1IDGJw7JFAPrn1mKXdnNwWztkRfKgXCOvrdYTvC0Q5x7xlbPSvYpiZmfBYbaZtDA=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake139-135.delta" sparkle:deltaFrom="135" length="8641266" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QEtRjtQRHrVWbhtUlJpoNB8gM8dUObJBzoCEjAXbnq7QwmvpeOZ7ciOqO63vl81HLY+99tFXEGYtTpsCMX1JAQ=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake139-134.delta" sparkle:deltaFrom="134" length="8638634" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ByEZO4GhouDE4weNAou+lVLI8Lxpe4EKSth37p12aJmdwFRDvNOx+zxgThpdKYX/DyqrMtUhlTqWK9vx4K4yDg=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake139-130.delta" sparkle:deltaFrom="130" length="9028222" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WWMAB+pieSCF4fz4Vw1d0a6ZVH862QJ9eBz5p3C+g2hCsSDIHfDh6gNL6hEkd/7T1AAm8woOZhutB/oDnEfxAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.16</title>
-            <description><![CDATA[
-<h3>1.0.16 · Make yourself at home</h3>
+            <description><![CDATA[<h3>1.0.16 · Make yourself at home</h3>
 <h4>Added</h4>
 <ul>
 <li><strong>Summarise new recordings by themselves.</strong> Turn it on in Settings ▸ Transcripts and each recording you make on your Mac is written up into its note as soon as it is transcribed: a summary, decisions and action items, on the AI you chose for summaries. Anything you typed during the meeting stays, under Your notes, and a note that already has a summary is never touched.</li>
@@ -37,7 +67,7 @@
 <li><strong>Schedule keeps up with your calendars.</strong> It now asks your calendar accounts for changes when you open it and every 5 minutes while it's open, so a meeting moved earlier in the day shows up without leaving MindLake. A new refresh button in its header, or ⌘R, asks straight away.</li>
 <li><strong>Choosing the chat's AI and model is quicker to read.</strong> The small icons under the chat box now open a slim list: each choice has its own glyph and a short name, and a tick shows the one in use, with no lines of explanation making it wide. The lists stay open while you take a screenshot.</li>
 </ul>
-            ]]></description>
+]]></description>
             <pubDate>Thu, 26 Nov 2026 13:51:22 +0000</pubDate>
             <sparkle:version>138</sparkle:version>
             <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
@@ -53,8 +83,7 @@
         </item>
         <item>
             <title>1.0.15</title>
-            <description><![CDATA[
-<h3>1.0.15 · Try it straight away</h3>
+            <description><![CDATA[<h3>1.0.15 · Try it straight away</h3>
 <h4>Changed</h4>
 <ul>
 <li><strong>Your free trial starts the moment you open MindLake.</strong> No email, no code and no card: the 14 days begin on their own, and the welcome no longer stops to ask you to sign in. You make an account only when you buy, or to use Sync and publishing.</li>
@@ -73,7 +102,7 @@
 <ul>
 <li><strong>You can always buy MindLake.</strong> On a Mac with no licence, signed out, MindLake's window offered only a sign-in: Buy was greyed out, or not there at all once the trial had ended. Buy MindLake and Get MindLake Cloud now work signed out too: press one, sign in with your email, and the checkout opens straight after (unless that email already holds a licence, when MindLake simply opens).</li>
 </ul>
-            ]]></description>
+]]></description>
             <pubDate>Thu, 19 Nov 2026 22:08:01 +0000</pubDate>
             <sparkle:version>137</sparkle:version>
             <sparkle:shortVersionString>1.0.15</sparkle:shortVersionString>
@@ -85,21 +114,6 @@
                 <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake137-130.delta" sparkle:deltaFrom="130" length="7570970" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="X1QVL6C0zWCAr648EKMl0750mMlNLZIUS1SsIQzG45iB4pE2uy40uIyExwMg+mjnao6L2RcyEqNZADikvt5iAw=="/>
                 <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake137-121.delta" sparkle:deltaFrom="121" length="7925170" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pZSGnOWH2k7NBP21FAY0IfgLrJacAcTDBSE1xvBEc4LCoeUBlNxpnEYk7HU2DTcMKP3iQE4HxWMbHm+ch87BDw=="/>
                 <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake137-120.delta" sparkle:deltaFrom="120" length="8032674" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KdRtTfmw8hZ+2rTaLJEHtWYAiR3uqv+hmRsDi5BK+S9b0ugGVS8Pxb4ctvvQrLxGZIHhKKJIJfs4Uo/ukXi6Ag=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.13</title>
-            <pubDate>Fri, 13 Nov 2026 12:17:30 +0000</pubDate>
-            <sparkle:version>135</sparkle:version>
-            <sparkle:shortVersionString>1.0.13</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake-1.0.13.zip" length="77025734" type="application/octet-stream" sparkle:edSignature="MQ4EI13seVVAXyM8+sB58H6Mm3MTs1veasGq8n8wyijj2HhZHPrc/rFuYfDoD86CQv36Tr9pD82Y+7J1N87mAA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake135-134.delta" sparkle:deltaFrom="134" length="3722674" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="P4Pw3Qx6VTLEe/ZlXrwUqsdz6HhLpt7+BYGWb/zsb8exWjGwjeZX8pbKFd4GujRGmt9+1God+YRXQClSJ7LlCQ=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake135-130.delta" sparkle:deltaFrom="130" length="6548450" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kYsEidnHeA+b+7j4YqgYRO32gxlnez3gK8vbEpZ7AAqhA5i1vOAz/E/9qOVcQAAOzJgjFgTICtZxCeW4FrAzDg=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake135-121.delta" sparkle:deltaFrom="121" length="7182726" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TKML/+LfOCCi5COPjcwoiBuVl80KfbsyWfUsTQL3To7PCpMOe7rbjaNm+BKelmhlQza9PVHUrPrdbq2BrubpAQ=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake135-120.delta" sparkle:deltaFrom="120" length="7232318" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9MmzA5SJTs70jMj4fDGMKErvEoOpOkL8gIIVS9zrqGjDVGj8LqQexgknUr9nW674RlqHHALceIljfa1Me1oLAQ=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake135-113.delta" sparkle:deltaFrom="113" length="8153086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="x36MtculJrq6iRhpvG1GW/FKY9INOdHm5WFLYp7SrBjBghiN9nmTqYFPGhi2jcMq8fcoD10lTxSN041HloRGCQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
