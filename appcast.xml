@@ -3,6 +3,21 @@
     <channel>
         <title>Mindlake</title>
         <item>
+            <title>1.0.16</title>
+            <pubDate>Thu, 26 Nov 2026 13:51:22 +0000</pubDate>
+            <sparkle:version>138</sparkle:version>
+            <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake-1.0.16.zip" length="77707883" type="application/octet-stream" sparkle:edSignature="VCBZEcQSdWrQ33mfCXH1Xqim4m+C+kE83iPnxL10AGHyb3I92Rfg38fWgmwbTQ95fCr2Jues5R/9iQ2eMZaWDg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake138-137.delta" sparkle:deltaFrom="137" length="7711914" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gaB7UYiog5qYMF5oGGUqK8/lq2bZvXyMsyPcK/dsqDN9sGMlFEy4LW3dGX4fRSRO1A1DeD+h6DMg/QEZ/3tBCQ=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake138-135.delta" sparkle:deltaFrom="135" length="8435118" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="i2LTDxNUK9iHlX/KRXmtni5Fa1rfd4rv9EqUO0qFIl/2WNdYCxP8/7zq4AYCVRjSS1QB33tzTYdG20pAx9o3Bw=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake138-134.delta" sparkle:deltaFrom="134" length="8449486" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UTCu6clyJHpJvkVgZsMSqEjXMONVYCmqSVMjTvmjGgXLFTpP2Cca8o0rlvpVczK2x/Zzamd0PVAV/P7CnEgYBQ=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake138-130.delta" sparkle:deltaFrom="130" length="8867002" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="b5pdXm9UfiNxg5fliO3ChJn/KbHagrBBgHzIb/l7U66pJ/YIeXpdPnsJ20XEt5DBHXFHbEzysYecGweP+GKtBA=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake138-121.delta" sparkle:deltaFrom="121" length="9071790" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SNa0tFFNVc3N8GRIhLfw59F2V6PSrwwzQeSAxrepNpDdO4bkDpHZxWqFAXAhiK63s/FGIIqmRJAv/AkLKSHFAA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.15</title>
             <pubDate>Thu, 19 Nov 2026 22:08:01 +0000</pubDate>
             <sparkle:version>137</sparkle:version>
@@ -30,21 +45,6 @@
                 <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake135-121.delta" sparkle:deltaFrom="121" length="7182726" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TKML/+LfOCCi5COPjcwoiBuVl80KfbsyWfUsTQL3To7PCpMOe7rbjaNm+BKelmhlQza9PVHUrPrdbq2BrubpAQ=="/>
                 <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake135-120.delta" sparkle:deltaFrom="120" length="7232318" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9MmzA5SJTs70jMj4fDGMKErvEoOpOkL8gIIVS9zrqGjDVGj8LqQexgknUr9nW674RlqHHALceIljfa1Me1oLAQ=="/>
                 <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake135-113.delta" sparkle:deltaFrom="113" length="8153086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="x36MtculJrq6iRhpvG1GW/FKY9INOdHm5WFLYp7SrBjBghiN9nmTqYFPGhi2jcMq8fcoD10lTxSN041HloRGCQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.12</title>
-            <pubDate>Fri, 13 Nov 2026 11:49:59 +0000</pubDate>
-            <sparkle:version>134</sparkle:version>
-            <sparkle:shortVersionString>1.0.12</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake-1.0.12.zip" length="77026310" type="application/octet-stream" sparkle:edSignature="IOdnaKdo9BW2SatDAd/9rTb/Bbn+WsWlVpJbZLGqMCfOSuQ4XrsyzsRUNwQ2vSuEvjockF5deuLZXrzRZCceCg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake134-130.delta" sparkle:deltaFrom="130" length="6552362" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="klU8sIMgzG6d8zUZBRNxOvM4jkTk6fe1X6CKbo2kuN60gL9f/pZEYKhOXikqlXazu9/vaxDM+k778H389PoYAg=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake134-121.delta" sparkle:deltaFrom="121" length="7179194" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SzcEJu+Tapn5OvhuhNNXcEl+JC5ylyrxYncV6UmMpMyHM3Q4eM/DgQSLW36q+dea5zCG7CDTdC2rleilxOkpCg=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake134-120.delta" sparkle:deltaFrom="120" length="7230934" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="T6qtjJI2ULEM6kJ28DEntoY9Nrd5MRk5zzOXNPR8B91salJS/OoeDZX7xRNxFVs54njDSyjex7Y5l81Pe0RtBQ=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake134-113.delta" sparkle:deltaFrom="113" length="8142926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ymQVyplL+It+MucgwNA0vAJiKw9F/hiNB1EAyl7A+EfS/y6Ac/MYUuOTHq2PUIUcz1eD6y3aJ/wW9fJWyweuBQ=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake134-111.delta" sparkle:deltaFrom="111" length="8323466" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="p0V+bqUPlY6qUm3INIP5ZlSFMPlLBk7yP7WMesvZep+WVFBdcKskU+qaZqiNKqMPpH5bG9VDMfjEno5LDgGoBw=="/>
             </sparkle:deltas>
         </item>
     </channel>
