@@ -4,6 +4,40 @@
         <title>Mindlake</title>
         <item>
             <title>1.0.16</title>
+            <description><![CDATA[
+<h3>1.0.16 · Make yourself at home</h3>
+<h4>Added</h4>
+<ul>
+<li><strong>Summarise new recordings by themselves.</strong> Turn it on in Settings ▸ Transcripts and each recording you make on your Mac is written up into its note as soon as it is transcribed: a summary, decisions and action items, on the AI you chose for summaries. Anything you typed during the meeting stays, under Your notes, and a note that already has a summary is never touched.</li>
+<li><strong>Bring your notes in while you set up.</strong> The welcome now offers to import your notes from another app as soon as your vault is ready: straight from the Notes app on your Mac, or from an export of the major note services, with a preview before anything is written. It carries on in the background while you finish setting up, and you can skip it and import later from Settings ▸ Import.</li>
+<li><strong>The chat can read your calendar, if you let it.</strong> Settings ▸ AI ▸ Permissions has a Calendar switch, off until you turn it on. Choose how many days it sees (today and tomorrow, a week back and two ahead, or a month either side), which calendars, and whether it sees who is invited and where. It reads a copy and can never change your calendar, and event notes are never included.</li>
+</ul>
+<h4>Fixed</h4>
+<ul>
+<li><strong>Publishing says what you get on a trial.</strong> The welcome said your first 3 notes publish for free, and then a trial was refused. Buying MindLake is what publishes up to 3 notes, and the welcome now says so. A note refused for want of a licence offers Buy MindLake as well as MindLake Cloud, and Settings ▸ Publishing says what your plan lets you publish.</li>
+<li><strong>An ended subscription says so.</strong> When MindLake Cloud ends, MindLake now says your subscription has ended instead of your free trial, and offers a link to take your published notes off the web.</li>
+<li><strong>Take Everything Down takes everything down.</strong> One folder that couldn't be taken down stopped the rest, so none of your single notes came down. Now every other folder and note still comes down, and you're told what didn't.</li>
+<li><strong>The Schedule's calendar list says whose calendar is whose.</strong> The filter groups calendars under their account, named after the matching folder in your vault where there is one (an account called Acme Retail shows as AR when you have an AR folder), with each calendar's colour beside it. The month picker now has a key under it saying what each colour is.</li>
+<li><strong>Window screenshots keep the open popover.</strong> Taking a screenshot of a window while a popover such as the Schedule's month picker was open captured only the popover. It now captures the window with the popover in it.</li>
+<li><strong>Dragging the Schedule's scroll bar scrolls it.</strong> With the side panel open, the scroll bar sat under the panel's resize edge, so dragging it resized the panel instead.</li>
+<li><strong>The chat's working mark is smaller and in line.</strong> The little lake beside "Thinking…" now sits in line with the steps above it, at their size, instead of standing out larger at the edge.</li>
+<li><strong>Transcripts you can click on every Mac.</strong> On a Mac that had not transcribed a recording itself, clicking a word in its transcript did nothing, the page did not follow along as it played and the turns had no times. It now picks up the timings that travel with the recording, so clicking plays from that word and the page follows playback wherever you open it.</li>
+<li><strong>The Schedule says when your Mac's calendar is not answering.</strong> When your Mac's own calendar service got stuck, the Schedule read "Nothing on" for months ahead, and every visit left more of MindLake waiting on it. Now MindLake waits a few seconds at most, says your calendar is not answering, keeps trying in the background and fills in the moment it recovers.</li>
+<li><strong>Recording a call no longer loses the other side when it starts as the call does.</strong> If you pressed record just as a call was connecting, MindLake could sometimes fail to pick up the call's sound, record nothing for 8 seconds and then keep only your microphone for the whole meeting. Now it records your microphone straight away while it keeps trying, and the other side joins the same recording the moment it can, including if it drops out mid-call. While the call's sound is missing, the recording bar shows an orange speaker so you know.</li>
+<li><strong>Sign In Again when a write-up stops on an expired sign-in.</strong> If Organise's write-ups stop because your AI sign-in on this Mac has run out, the bar now offers Sign In Again, which opens Terminal straight on the sign-in, instead of only an error to dismiss.</li>
+<li><strong>Finding notes by meaning finishes building.</strong> On a Mac that had been running for a while it could stop part-way, saying "still working" while doing nothing, because it mistook leftover memory use for a busy Mac. It now waits only while the Mac really is short of memory or busy, and says so when it is waiting. The same fix lets tidying, filing and source indexing carry on when they had stopped for the same reason.</li>
+<li><strong>Audio in a note's header opens the recording.</strong> On the Graph page it opened the chat instead. When a note's only source is its recording (or one file), pressing it now opens that recording, with its player and transcript, beside the list of sources.</li>
+<li><strong>The notch moves on once you've recorded a meeting.</strong> Stopping the recording of a meeting now brings up the next one, at the notch and beside the record button, instead of the meeting you just recorded until its booked end time. A new Skip button on the notch's meeting card moves on by hand, recorded or not, and a meeting you're done with stays done if MindLake restarts.</li>
+<li><strong>A search inside a folder points you to the rest.</strong> Searching while a folder, tag or filter is selected looks only there. When nothing there matches but other notes do, MindLake now says "No matches in" that folder and offers Search All Notes with how many it found, keeping what you typed.</li>
+<li><strong>Hidden calendars stay hidden.</strong> A calendar you switch off in the Schedule's filter no longer offers its meetings at the notch, beside the record button, or when MindLake asks "is this your meeting?". Calendars that share a name now show their account in the filter, so you can tell which one is which.</li>
+</ul>
+<h4>Changed</h4>
+<ul>
+<li><strong>What the AI can see, in one place.</strong> Settings ▸ AI starts with a Permissions box: your notes, open tasks, calendar and contacts, and whether it may edit notes, each with its own switch and an ⓘ to explain it. Switching one off takes it out of a chat that is already open, too. Advanced is now a single row that opens which model runs each job and the search index, whose counts have an ⓘ each.</li>
+<li><strong>Schedule keeps up with your calendars.</strong> It now asks your calendar accounts for changes when you open it and every 5 minutes while it's open, so a meeting moved earlier in the day shows up without leaving MindLake. A new refresh button in its header, or ⌘R, asks straight away.</li>
+<li><strong>Choosing the chat's AI and model is quicker to read.</strong> The small icons under the chat box now open a slim list: each choice has its own glyph and a short name, and a tick shows the one in use, with no lines of explanation making it wide. The lists stay open while you take a screenshot.</li>
+</ul>
+            ]]></description>
             <pubDate>Thu, 26 Nov 2026 13:51:22 +0000</pubDate>
             <sparkle:version>138</sparkle:version>
             <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
@@ -19,6 +53,27 @@
         </item>
         <item>
             <title>1.0.15</title>
+            <description><![CDATA[
+<h3>1.0.15 · Try it straight away</h3>
+<h4>Changed</h4>
+<ul>
+<li><strong>Your free trial starts the moment you open MindLake.</strong> No email, no code and no card: the 14 days begin on their own, and the welcome no longer stops to ask you to sign in. You make an account only when you buy, or to use Sync and publishing.</li>
+<li><strong>Signing in to buy or start your trial looks the part.</strong> The email box and its button are now large and clear, in the same style as the price buttons, with one short line underneath, and the code you're emailed goes in a big box of its own. The welcome's sign-in step looks the same. When your licence is busy on other Macs, signing in moves it to this one in a single step.</li>
+</ul>
+<h3>1.0.14 · Glyphs and colours</h3>
+<h4>Added</h4>
+<ul>
+<li><strong>Glyphs and colours for folders and tags.</strong> Right-click a folder or tag in the sidebar and choose Glyph &amp; Colour to give it its own line glyph, from a searchable set grouped into writing, work, home, travel, nature and more, and one of twelve colours; None puts it back. It shows in the sidebar, in Settings ▸ Tags &amp; Folders, on a note's folder and tag chips and beside the page heading. It is kept in your vault, so your iPhone shows it too, in the folder and tag menus and on a note's tags; choosing one on the iPhone comes later.</li>
+</ul>
+<h4>Changed</h4>
+<ul>
+<li><strong>A new look for buying MindLake.</strong> When your free trial ends, or before it starts, MindLake's window now sits on the welcome's moving colours: the name large, what MindLake does in six short lines, and two big buttons, one for the licence and one for MindLake Cloud, with the price in your own currency. "Already bought? Sign In" sits underneath, and the long paragraphs are gone.</li>
+</ul>
+<h4>Fixed</h4>
+<ul>
+<li><strong>You can always buy MindLake.</strong> On a Mac with no licence, signed out, MindLake's window offered only a sign-in: Buy was greyed out, or not there at all once the trial had ended. Buy MindLake and Get MindLake Cloud now work signed out too: press one, sign in with your email, and the checkout opens straight after (unless that email already holds a licence, when MindLake simply opens).</li>
+</ul>
+            ]]></description>
             <pubDate>Thu, 19 Nov 2026 22:08:01 +0000</pubDate>
             <sparkle:version>137</sparkle:version>
             <sparkle:shortVersionString>1.0.15</sparkle:shortVersionString>
