@@ -3,6 +3,147 @@
     <channel>
         <title>Mindlake</title>
         <item>
+            <title>1.0.36</title>
+            <pubDate>Fri, 27 Nov 2026 23:46:56 +0000</pubDate>
+            <sparkle:version>158</sparkle:version>
+            <sparkle:shortVersionString>1.0.36</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>1.0.36 · A tidier menu bar</h3>
+<h4>Changed</h4>
+<ul>
+<li><strong>A tidier menu bar panel on the Mac.</strong> The search now sits on the same line as the MindLake logo, the two matched in height and corners (click the logo to open MindLake), and New note, Voice, Video and Screenshot are four rectangular buttons sharing one row, with New note's shortcut in its hint. Video and Screenshot only show while Screenshot capture is on in Settings ▸ Features.</li>
+<li><strong>⌘/ opens the chat ready to type.</strong> The cursor lands in the chat box, so you can start typing straight away. If the chat is already open but your cursor is in a note, ⌘/ brings the cursor to the chat box instead of closing it; press it again to close. ⇧⌘A, the AI button and Ask in the Command Center do the same, and a chat that opens by itself never takes the cursor from your note.</li>
+</ul>
+<h4>Fixed</h4>
+<ul>
+<li><strong>Scrolling Sources is smoother on a laptop's own screen.</strong> Pictures are prepared for the screen you are looking at before they reach it, so the grid no longer stops to convert their colours as you scroll, and the rows ahead of your scroll load quietly in the background instead of competing with the scroll itself. After a fast scroll the tiles you stop on sharpen straight away, instead of waiting while every picture you scrolled past was loaded first.</li>
+</ul>
+<h3>1.0.35 · Taps beside pictures</h3>
+<h4>Fixed</h4>
+<ul>
+<li><strong>On iPhone, a tap beside a picture no longer opens its raw text.</strong> Tapping just left or right of the pictures in a note, or in the thin strip above them, used to bring up the keyboard with the picture's raw text showing. The pictures now stay drawn and nothing moves.</li>
+</ul>
+<h3>1.0.34 · The line you tap stays in view</h3>
+<h4>Changed</h4>
+<ul>
+<li><strong>Hold to dictate starts the moment you press.</strong> Holding the dictation key now listens from the instant the key goes down, so words said straight away are kept, and the start sound comes sooner. Your words also arrive faster after you let go: the speech model gets ready while you are still talking.</li>
+<li><strong>Softer dictation sounds.</strong> A soft tap as dictation starts and a lower one as it stops, a fraction of the length and much quieter than before. They still turn off in Settings.</li>
+</ul>
+<h4>Fixed</h4>
+<ul>
+<li><strong>On iPhone, the line you tap stays in view when the keyboard comes up.</strong> Tapping text near the bottom of a note used to leave that line half hidden behind the formatting bar and the top of the keyboard; it now sits just above the bar. The same goes when link or snippet suggestions appear above the bar while you type.</li>
+<li><strong>Dictations one after another get a space between them</strong> in apps whose text MindLake can't read, instead of running together ("Hey there.What's up?"), as long as you haven't typed or clicked in between.</li>
+</ul>
+<h3>1.0.33 · Snippets suggest themselves</h3>
+<h4>Added</h4>
+<ul>
+<li><strong>Snippets suggest themselves as you type.</strong> Type a colon and a letter or two in a note and the snippets and templates that match appear under the cursor, each with a line of what it puts in, narrowing as you type. On the Mac move with the arrows, press Tab or Return to put one in, or Escape to close the list; on iPhone tap one above the keyboard. Typing a whole shortcut still works as before.</li>
+<li><strong>Blanks to fill in.</strong> Write <code>${name}</code> in a snippet for a blank: it goes in selected, ready to type over, and typing in it fills every other blank with the same name. Tab moves to the next blank (Shift-Tab goes back), and Escape or clicking away finishes. On iPhone, Next blank and Done sit above the keyboard. <code>$|$</code> can now appear more than once too, and the snippet editor's Add Blank button puts a blank at the cursor.</li>
+<li><strong>Backspace takes a snippet back out.</strong> Straight after a snippet goes in, one Backspace puts back exactly what you typed. Any other key, or moving the cursor, keeps the snippet. Undo still works as before.</li>
+</ul>
+<h4>Changed</h4>
+<ul>
+<li><strong>Templates start on their own line</strong> when you put one in partway along a line.</li>
+<li><strong>Sources fills in at once.</strong> Thumbnails are made in the background as soon as a picture, PDF or video lands in your vault, even while the Mac is busy, so opening Sources finds them ready instead of drawing them one by one as you scroll. Every tile shows its colours on the very first frame and sharpens a moment later, and the rows just ahead of your scroll are fetched before you reach them.</li>
+</ul>
+<h4>Fixed</h4>
+<ul>
+<li><strong>The + beside a list row always adds a row you can see.</strong> The new row appears right below the row you pointed at, outlined, with its first cell ready to type, even when the list is sorted, filtered or searched (a sorted list used to send it to the bottom, out of sight). New row and the strip under the table add at the end the same way and scroll to it.</li>
+<li><strong>Drag rows by their handle in a sorted list too.</strong> Dropping a row switches the list to your own order, starting from the order you saw, and the handle's hint says so before you drag. Dragging past the top or bottom of the view scrolls it, so a row can go all the way to the first or last place, and a clearer line shows where it will land.</li>
+<li><strong>Lists changed on your other Mac show up there right away.</strong> New rows, a new order or a sort turned off used to wait until the app was reopened when no note had changed at the same time. A blank row added to the end of a one-column list now carries across too.</li>
+<li><strong>Templates are snippets, in one list.</strong> Templates sit among your snippets as ordinary rows, sorted with them, a Template type with its own icon and filed under Templates, with no separate headings. Pick one and just type: it opens in the normal editor with its fill-ins shown as written, and saves as you go. No pen, no separate window. File ▸ New from Template ▸ Edit Template takes you there too.</li>
+<li><strong>Snippets edit in place too.</strong> Pick a snippet and change it right there: the shortcut is the title (a new one is taken when you press Return or click away), with its description, other shortcuts, Whole word and Follow case under it, and the text in the normal editor. Everything saves as you type. The + still starts a new snippet.</li>
+</ul>
+<h3>1.0.32 · Pictures close cleanly</h3>
+<h4>Fixed</h4>
+<ul>
+<li><strong>On iPhone, opening a picture in a note and closing it leaves the note as you had it.</strong> The pictures stay drawn, the note stays where you had scrolled to, and the keyboard only comes back if it was up before. Closing used to drop you onto a big blank space or the picture's raw text, with the keyboard up.</li>
+</ul>
+<h3>1.0.31 · Room above the boxes</h3>
+<h4>Fixed</h4>
+<ul>
+<li><strong>On iPhone, the cursor no longer dips into a code block or callout below it.</strong> The line just above one now has a little more room, so the blinking cursor sits wholly above the box at its full height. The boxes look exactly as before.</li>
+</ul>
+<h4>Changed</h4>
+<ul>
+<li><strong>A Markdown file's window wears a note's header.</strong> Its top bar now matches an open note's: the folder as a pill (click to show it in Finder), the file as a tab, and the same full-size buttons, sitting the same way beside the window's buttons.</li>
+</ul>
+<h3>1.0.30 · A new Today widget</h3>
+<h4>Changed</h4>
+<ul>
+<li><strong>A new look for the Today widget on your iPhone.</strong> The large size shows the date in big type beside this month's calendar, with the days that have something on shaded and today ringed, then Today and Tomorrow: all-day events as grey tags, meetings with their times, and tasks with a checkbox (an overdue one shows its date). Tap the arrows to look at another month, or the month name to come back. A + starts a new task. The medium and small sizes share the look.</li>
+</ul>
+<h3>1.0.29 · Fuller starter templates</h3>
+<h4>Changed</h4>
+<ul>
+<li><strong>Starter templates with something in them.</strong> Every heading now says what goes under it, Agenda and Top 3 start as numbered lists, the Meeting template asks for its purpose, 1-to-1 adds Growth, Daily adds Tomorrow, Weekly adds Lessons, and Project has a milestones table. The prompts never stay in a written-up note. File ▸ New from Template ▸ Add Missing Starter Templates brings untouched starters up to date.</li>
+</ul>
+<h3>1.0.28 · Meetings on your iPhone, designed exports</h3>
+<h4>Added</h4>
+<ul>
+<li><strong>Meeting notes fill in from the calendar on your iPhone too.</strong> New from Template and <code>:meeting</code> ask which meeting the note is for, today's first, and a note already tied to a meeting uses that one, so the date, time and people are the meeting's, as on the Mac.</li>
+<li><strong>Export a note as a designed document.</strong> Export, in a note's ⋯ menu and in a Markdown file's window, now offers PDF, Word, web page or Markdown. The PDF is laid out for reading rather than copied off the screen: a title block, a print typeface, your highlight colour in the small touches, tidy tables, quotes, callouts and checklists, your pictures, and page numbers on longer documents. The Word document opens ready to edit, and the web page is one file that follows light or dark mode.</li>
+</ul>
+<h4>Fixed</h4>
+<ul>
+<li><strong>The buttons in a Markdown file's window respond.</strong> The eye switches between the finished note and its raw Markdown, and stays lit while the Markdown shows. Every button there, the Aa box included, says what it does when you rest the pointer on it.</li>
+<li><strong>The cursor stays steady on a Markdown file's first lines.</strong> Stepping down from the first line of a file that doesn't open on a heading no longer makes the cursor grow and drop; the first line is spaced like the rest.</li>
+</ul>
+<h3>1.0.27 · Meeting notes from the calendar</h3>
+<h4>Added</h4>
+<ul>
+<li><strong>Meeting notes fill in from the calendar.</strong> The Meeting template now writes the meeting's own day, time and people, not the day you happen to make the note. New from Template and <code>:meeting</code> ask which meeting it's for, today's first and the next two weeks after, and a note already tied to a meeting just uses that one. Notes made when you record a calendar meeting start from your Meeting template too. In your own templates, use <code>{{event.date}}</code>, <code>{{event.time}}</code>, <code>{{event.title}}</code>, <code>{{event.attendees}}</code>, or <code>{{event.date+7}}</code> for a week after the meeting.</li>
+<li><strong>Add Missing Starter Templates.</strong> File ▸ New from Template adds any starters you don't have and brings untouched ones up to date, leaving the ones you've changed alone.</li>
+</ul>
+<h3>1.0.26 · Dates in snippets</h3>
+<h4>Added</h4>
+<ul>
+<li><strong>Dates that count forward in snippets.</strong> Write <code>{{date+7}}</code> in a snippet and it becomes the date a week from today, ready for a task's <code>due:</code>, so <code>- [ ] Chase the invoice due:{{date+7}}</code> lands as a task due next week. <code>{{start+7}}</code> asks you for a start date when the snippet expands ("friday", "12 dec", "in 2 weeks") and counts from that, on your Mac and your iPhone. Add <code>w</code>, <code>m</code> or <code>y</code> to count in weeks, months or years. Templates take <code>{{date+7}}</code> too.</li>
+</ul>
+<h3>1.0.25 · Templates</h3>
+<h4>Added</h4>
+<ul>
+<li><strong>Templates out of the box.</strong> A vault with no templates gets Meeting, 1-to-1, Daily, Weekly and Project, in your language, ready to change. Delete one and it stays deleted.</li>
+<li><strong>Templates are snippets too.</strong> Type a template's name after a colon, like <code>:meeting</code>, then a space or Return, and the whole template drops into your note with today's date filled in. Your templates sit at the top of the Snippets page, where you can preview them, start a note from one or open one to edit.</li>
+<li><strong>New from Template on your iPhone.</strong> Start a note from any of your templates from the ⋯ menu, and type their shortcuts in the iPhone editor.</li>
+<li><strong>The assistant knows your templates.</strong> Ask for "a new note from my 1-to-1 template" and it makes one. Change the Meeting template and meeting write-ups, automatic ones included, use your headings in your order.</li>
+<li><strong>Change a date or name from the keyboard.</strong> On a task line, → or Tab next to a date or name pill steps into it and opens its choices with the cursor ready: type to narrow the days or the people, ↑ ↓ and Return to pick, or → again to step out past it. ← hops back over a pill in one press. Tab and Shift-Tab for nesting list lines are now listed in Help too.</li>
+</ul>
+<h4>Fixed</h4>
+<ul>
+<li><strong>Notes started from a template still get written up.</strong> A note made from a template is no longer mistaken for one that is already written up, and its empty headings and checkboxes don't linger after the write-up. Templates no longer show up as documents to convert.</li>
+<li><strong>Pill labels sit in the middle.</strong> The words in date and name pills are centred in the pill instead of sitting low.</li>
+<li><strong>Names in your notes stay put.</strong> A name on a task line stays a pill when you click beside it or move the pointer over it, instead of flipping back to its @handle and shifting the line. The caret steps over a name in one go, Backspace removes it whole, and a name you're typing turns into its pill as soon as you move on. Edit as Text on its menu still lets you change the handle by hand.</li>
+<li><strong>The ••• on a task line sits beside the text.</strong> It shows just past the end of the line instead of over it, so it no longer covers a name or date at the end of a long task.</li>
+</ul>
+<h3>1.0.24 · Tasks from your notes</h3>
+<h4>Added</h4>
+<ul>
+<li><strong>Open a task in Tasks from your iPhone notes.</strong> The task line you're editing shows a ••• at its right; tap it and Tasks opens on that task. A task's date and name menus have Show in Tasks too.</li>
+</ul>
+<h4>Fixed</h4>
+<ul>
+<li><strong>No gap when you edit a name.</strong> With the caret in an @name on a task line, the name shows as you typed it, without a wide space after the @.</li>
+<li><strong>Task dates stay put.</strong> A date written with the calendar mark could vanish from its task line after you edited the line above it.</li>
+</ul>
+<h3>1.0.23 · Siri and widgets</h3>
+<h4>Added</h4>
+<ul>
+<li><strong>Add tasks and notes with Siri, hands-free.</strong> On your iPhone, say "Add a task to MindLake", then the task, like "call Julius tomorrow": it goes into your Tasks Inbox with its due date and Siri tells you what it added, without opening the app. "Note in MindLake" saves a new note the same way. Both are in the Shortcuts app too, and Siri's phrases now work in all six languages.</li>
+<li><strong>Widgets for your iPhone's home screen.</strong> Today shows the meetings left today and the tasks due, with overdue ones in red; tap either to open your Schedule or Tasks. It also fits the Lock Screen. Quick Capture starts a note, a task, a recording or a scan in one tap.</li>
+<li><strong>New Note and Record in Control Center.</strong> Add either to Control Center, the Lock Screen or the Action button.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake-1.0.36.zip" length="78997556" type="application/octet-stream" sparkle:edSignature="HzfIWIgXNfPxT0T6hIr4Nqj/BSMEDJcZ5bX1g6lCLAzi6SrxGr9YCWsPMbz8FUAM45KIKxGvNv5G9V97i+10Aw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake158-144.delta" sparkle:deltaFrom="144" length="8760662" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="27i+tucjFiq1MwZ9MIiJEf5UVaAe9PbLcOr9R3Ig2+NvQLrBChW8pv0y5Bb4CUMgmZBxLVP9nn+8PYEokWlkAg=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake158-139.delta" sparkle:deltaFrom="139" length="9595130" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mESSmtQwxIQ8xMoaLHvVF6Nw4goTsFpbkOSadtwmnpTKHDNi0cdT1AgjAFY/ns/RRL4qwckfUsK0w/6OGd6nCw=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake158-138.delta" sparkle:deltaFrom="138" length="9695918" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/iDGpGshYk7uTK0AuVcnzuGj3+kIEcjwxGg8H3v0eVc6Boc2hID27QlRYSOvK17iECZ35Rd172nDgpcHG2KKBg=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake158-137.delta" sparkle:deltaFrom="137" length="10513170" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="T+FH73ZIZ1em8O2UqY++GyOofQSt/MGcr0Hg1G4R2yqeLLOz5yeRhfSsRoX/PPWmUN1iQR3rgODUU1wYRlnXBQ=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake158-135.delta" sparkle:deltaFrom="135" length="11075182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/j3OXg47T9liB/DgR+yAOSaLhe2nA8sePwRICNDnIMSU8TV1rCRHxVSqTZfP9SBASrhdV5EUTksSQD+I5tInBQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.22</title>
             <pubDate>Thu, 26 Nov 2026 23:45:16 +0000</pubDate>
             <sparkle:version>144</sparkle:version>
@@ -100,54 +241,6 @@
                 <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake139-135.delta" sparkle:deltaFrom="135" length="8641266" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QEtRjtQRHrVWbhtUlJpoNB8gM8dUObJBzoCEjAXbnq7QwmvpeOZ7ciOqO63vl81HLY+99tFXEGYtTpsCMX1JAQ=="/>
                 <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake139-134.delta" sparkle:deltaFrom="134" length="8638634" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ByEZO4GhouDE4weNAou+lVLI8Lxpe4EKSth37p12aJmdwFRDvNOx+zxgThpdKYX/DyqrMtUhlTqWK9vx4K4yDg=="/>
                 <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake139-130.delta" sparkle:deltaFrom="130" length="9028222" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WWMAB+pieSCF4fz4Vw1d0a6ZVH862QJ9eBz5p3C+g2hCsSDIHfDh6gNL6hEkd/7T1AAm8woOZhutB/oDnEfxAw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.16</title>
-            <description><![CDATA[<h3>1.0.16 · Make yourself at home</h3>
-<h4>Added</h4>
-<ul>
-<li><strong>Summarise new recordings by themselves.</strong> Turn it on in Settings ▸ Transcripts and each recording you make on your Mac is written up into its note as soon as it is transcribed: a summary, decisions and action items, on the AI you chose for summaries. Anything you typed during the meeting stays, under Your notes, and a note that already has a summary is never touched.</li>
-<li><strong>Bring your notes in while you set up.</strong> The welcome now offers to import your notes from another app as soon as your vault is ready: straight from the Notes app on your Mac, or from an export of the major note services, with a preview before anything is written. It carries on in the background while you finish setting up, and you can skip it and import later from Settings ▸ Import.</li>
-<li><strong>The chat can read your calendar, if you let it.</strong> Settings ▸ AI ▸ Permissions has a Calendar switch, off until you turn it on. Choose how many days it sees (today and tomorrow, a week back and two ahead, or a month either side), which calendars, and whether it sees who is invited and where. It reads a copy and can never change your calendar, and event notes are never included.</li>
-</ul>
-<h4>Fixed</h4>
-<ul>
-<li><strong>Publishing says what you get on a trial.</strong> The welcome said your first 3 notes publish for free, and then a trial was refused. Buying MindLake is what publishes up to 3 notes, and the welcome now says so. A note refused for want of a licence offers Buy MindLake as well as MindLake Cloud, and Settings ▸ Publishing says what your plan lets you publish.</li>
-<li><strong>An ended subscription says so.</strong> When MindLake Cloud ends, MindLake now says your subscription has ended instead of your free trial, and offers a link to take your published notes off the web.</li>
-<li><strong>Take Everything Down takes everything down.</strong> One folder that couldn't be taken down stopped the rest, so none of your single notes came down. Now every other folder and note still comes down, and you're told what didn't.</li>
-<li><strong>The Schedule's calendar list says whose calendar is whose.</strong> The filter groups calendars under their account, named after the matching folder in your vault where there is one (an account called Acme Retail shows as AR when you have an AR folder), with each calendar's colour beside it. The month picker now has a key under it saying what each colour is.</li>
-<li><strong>Window screenshots keep the open popover.</strong> Taking a screenshot of a window while a popover such as the Schedule's month picker was open captured only the popover. It now captures the window with the popover in it.</li>
-<li><strong>Dragging the Schedule's scroll bar scrolls it.</strong> With the side panel open, the scroll bar sat under the panel's resize edge, so dragging it resized the panel instead.</li>
-<li><strong>The chat's working mark is smaller and in line.</strong> The little lake beside "Thinking…" now sits in line with the steps above it, at their size, instead of standing out larger at the edge.</li>
-<li><strong>Transcripts you can click on every Mac.</strong> On a Mac that had not transcribed a recording itself, clicking a word in its transcript did nothing, the page did not follow along as it played and the turns had no times. It now picks up the timings that travel with the recording, so clicking plays from that word and the page follows playback wherever you open it.</li>
-<li><strong>The Schedule says when your Mac's calendar is not answering.</strong> When your Mac's own calendar service got stuck, the Schedule read "Nothing on" for months ahead, and every visit left more of MindLake waiting on it. Now MindLake waits a few seconds at most, says your calendar is not answering, keeps trying in the background and fills in the moment it recovers.</li>
-<li><strong>Recording a call no longer loses the other side when it starts as the call does.</strong> If you pressed record just as a call was connecting, MindLake could sometimes fail to pick up the call's sound, record nothing for 8 seconds and then keep only your microphone for the whole meeting. Now it records your microphone straight away while it keeps trying, and the other side joins the same recording the moment it can, including if it drops out mid-call. While the call's sound is missing, the recording bar shows an orange speaker so you know.</li>
-<li><strong>Sign In Again when a write-up stops on an expired sign-in.</strong> If Organise's write-ups stop because your AI sign-in on this Mac has run out, the bar now offers Sign In Again, which opens Terminal straight on the sign-in, instead of only an error to dismiss.</li>
-<li><strong>Finding notes by meaning finishes building.</strong> On a Mac that had been running for a while it could stop part-way, saying "still working" while doing nothing, because it mistook leftover memory use for a busy Mac. It now waits only while the Mac really is short of memory or busy, and says so when it is waiting. The same fix lets tidying, filing and source indexing carry on when they had stopped for the same reason.</li>
-<li><strong>Audio in a note's header opens the recording.</strong> On the Graph page it opened the chat instead. When a note's only source is its recording (or one file), pressing it now opens that recording, with its player and transcript, beside the list of sources.</li>
-<li><strong>The notch moves on once you've recorded a meeting.</strong> Stopping the recording of a meeting now brings up the next one, at the notch and beside the record button, instead of the meeting you just recorded until its booked end time. A new Skip button on the notch's meeting card moves on by hand, recorded or not, and a meeting you're done with stays done if MindLake restarts.</li>
-<li><strong>A search inside a folder points you to the rest.</strong> Searching while a folder, tag or filter is selected looks only there. When nothing there matches but other notes do, MindLake now says "No matches in" that folder and offers Search All Notes with how many it found, keeping what you typed.</li>
-<li><strong>Hidden calendars stay hidden.</strong> A calendar you switch off in the Schedule's filter no longer offers its meetings at the notch, beside the record button, or when MindLake asks "is this your meeting?". Calendars that share a name now show their account in the filter, so you can tell which one is which.</li>
-</ul>
-<h4>Changed</h4>
-<ul>
-<li><strong>What the AI can see, in one place.</strong> Settings ▸ AI starts with a Permissions box: your notes, open tasks, calendar and contacts, and whether it may edit notes, each with its own switch and an ⓘ to explain it. Switching one off takes it out of a chat that is already open, too. Advanced is now a single row that opens which model runs each job and the search index, whose counts have an ⓘ each.</li>
-<li><strong>Schedule keeps up with your calendars.</strong> It now asks your calendar accounts for changes when you open it and every 5 minutes while it's open, so a meeting moved earlier in the day shows up without leaving MindLake. A new refresh button in its header, or ⌘R, asks straight away.</li>
-<li><strong>Choosing the chat's AI and model is quicker to read.</strong> The small icons under the chat box now open a slim list: each choice has its own glyph and a short name, and a tick shows the one in use, with no lines of explanation making it wide. The lists stay open while you take a screenshot.</li>
-</ul>
-]]></description>
-            <pubDate>Thu, 26 Nov 2026 13:51:22 +0000</pubDate>
-            <sparkle:version>138</sparkle:version>
-            <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake-1.0.16.zip" length="77707883" type="application/octet-stream" sparkle:edSignature="VCBZEcQSdWrQ33mfCXH1Xqim4m+C+kE83iPnxL10AGHyb3I92Rfg38fWgmwbTQ95fCr2Jues5R/9iQ2eMZaWDg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake138-137.delta" sparkle:deltaFrom="137" length="7711914" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gaB7UYiog5qYMF5oGGUqK8/lq2bZvXyMsyPcK/dsqDN9sGMlFEy4LW3dGX4fRSRO1A1DeD+h6DMg/QEZ/3tBCQ=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake138-135.delta" sparkle:deltaFrom="135" length="8435118" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="i2LTDxNUK9iHlX/KRXmtni5Fa1rfd4rv9EqUO0qFIl/2WNdYCxP8/7zq4AYCVRjSS1QB33tzTYdG20pAx9o3Bw=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake138-134.delta" sparkle:deltaFrom="134" length="8449486" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UTCu6clyJHpJvkVgZsMSqEjXMONVYCmqSVMjTvmjGgXLFTpP2Cca8o0rlvpVczK2x/Zzamd0PVAV/P7CnEgYBQ=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake138-130.delta" sparkle:deltaFrom="130" length="8867002" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="b5pdXm9UfiNxg5fliO3ChJn/KbHagrBBgHzIb/l7U66pJ/YIeXpdPnsJ20XEt5DBHXFHbEzysYecGweP+GKtBA=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake138-121.delta" sparkle:deltaFrom="121" length="9071790" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SNa0tFFNVc3N8GRIhLfw59F2V6PSrwwzQeSAxrepNpDdO4bkDpHZxWqFAXAhiK63s/FGIIqmRJAv/AkLKSHFAA=="/>
             </sparkle:deltas>
         </item>
     </channel>
