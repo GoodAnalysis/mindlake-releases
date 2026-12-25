@@ -3,6 +3,91 @@
     <channel>
         <title>Mindlake</title>
         <item>
+            <title>1.0.71</title>
+            <pubDate>Fri, 25 Dec 2026 12:53:45 +0000</pubDate>
+            <sparkle:version>193</sparkle:version>
+            <sparkle:shortVersionString>1.0.71</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>1.0.71 · One note stays one note, and a lock holds everywhere</h3>
+<h4>Added</h4>
+<ul>
+<li><strong>See and change where an Inbox note will go (Mac).</strong> On Organise's File the Inbox cards, the folder is now shown where it used to say Unfiled. Click it to choose another, or to make a new one; File then puts the note there. MindLake learns from it: choose a different folder for a couple of similar notes and it suggests that one for the next. Do All uses the folders you chose, and Undo takes back both the move and what was learned from it.</li>
+</ul>
+<h4>Improved</h4>
+<ul>
+<li><strong>Transcribe a source again from its own page (Mac).</strong> A recording among a note's sources now has the same button your note's own recording has, and Re-transcribe is in its right-click menu too. You see how far it has got on its page and "(transcribing)" beside it in the list, and names you gave its speakers stay with their voices.</li>
+<li><strong>See who spoke when in every recording (Mac).</strong> The speakers button was only there for a note's own recording. Now any recording among its sources has it too, with a part of the waveform for each person.</li>
+<li><strong>The rows view reads like a page on a wide window (Mac).</strong> Notes now sit in a centred column rather than running edge to edge, the lines between them are clear enough to see, and the highlight on the note you've picked lines up with them.</li>
+<li><strong>Organise opens straight away (Mac).</strong> The page used to be a spinner until every note had been looked through. Now that is usually done before you get there, and if it isn't, the page is there with the MindLake logo drawing itself where your notes will be.</li>
+<li><strong>An import shows you your notes as they will look (Mac).</strong> Before you import, the sample notes in the preview are now drawn as notes, with their headings, tables, tick boxes, links and the pictures from your export. They used to be shown as raw text.</li>
+<li><strong>Suggestions find the right folder inside a folder (Mac and Windows).</strong> When a folder has others in it, the one suggested now comes from the note: where you keep notes with the same people, from the same meetings, or about the same things. It used to be whichever one had the most in it.</li>
+<li><strong>Pages with a lot of buttons open without a pause (Mac).</strong> The short hint you get when you rest on a button was read from disk again every time a page was drawn, for every button on it. Now each one is there at once, in every language.</li>
+<li><strong>Far less going on in the background (Mac).</strong> The log MindLake keeps on your Mac, to help track down a crash, could take more work to write than the rest of the app put together, and at times hundreds of megabytes of memory. It is now written as things happen, so it also has the last moments before a crash.</li>
+<li><strong>Fewer hangs in everyday use (Mac).</strong> The app could freeze for half a second or more while the assistant was thinking, while a recording played, and when you took a screenshot. The parts that move now move on their own, so clicks no longer wait behind them.</li>
+<li><strong>Filing one Inbox note no longer clears the others for a moment (Mac).</strong> The rest of the cards stay where they are while MindLake takes in what you just did.</li>
+<li><strong>Who spoke when now lines up with the recording (Mac).</strong> Open the speakers under a recording and each person has their own part of the waveform, right underneath the same moment in the one above, with one line showing where you are through all of them. Click someone's part, or drag along it, to go there.</li>
+<li><strong>Close every tab at once (Mac).</strong> Point at All Notes at the start of your tabs and an × comes out beside it. Click it to close them all. Reopen Closed Tab brings them back one at a time.</li>
+<li><strong>The MindLake logo draws itself while a page loads (Mac).</strong> Tables, pictures, PDFs, your calendar and other pages used to show a plain spinner. The logo only appears if the wait is long enough to notice.</li>
+<li><strong>Typing in long notes is several times faster (Mac).</strong> Letters, deletes and Return used to take longer the longer the note was, up to a quarter of a second for each letter in a very long one.</li>
+<li><strong>Notes with recordings open faster (Mac).</strong> The names and terms you have taught the app are found in a transcript almost at once, and the file of word timings is no longer read again every time the note is drawn.</li>
+</ul>
+<h4>Fixed</h4>
+<ul>
+<li><strong>Formulas no longer sit in a dark box (Mac).</strong> A formula on lines of its own was drawn on a solid block, dark in light mode and white in dark, which made it hard to read. It now sits on the page like the rest of the note.</li>
+<li><strong>A wide table's buttons stay on the screen (Mac).</strong> On a table wider than its page, sort, filter, search and New row could be off the right edge, with the last columns out of reach beside them. The page now keeps to the window's width, and only the columns scroll sideways.</li>
+<li><strong>Re-transcribe does the recording you are looking at (Mac).</strong> With one of a note's sources open, it used to transcribe the note's own recording again instead, and nothing on the page moved. The menu now says which recording it means, and pressing it twice doesn't do the work twice.</li>
+<li><strong>Your old transcript is safe until the new one is ready (Mac).</strong> Transcribing a source again used to clear its text first, so a run that failed, or closing the app, could lose it. The old text now stays where it is until there is new text to take its place, and is kept in Sources if anything would be lost with it.</li>
+<li><strong>Transcribing the same recording again no longer fills Sources with copies (Mac).</strong> Each press used to leave another "Transcript" with almost the same words in it. Now an old one is kept only when it says something the new one doesn't, or you had worked on it.</li>
+<li><strong>No more file details at the top of a transcript (Mac and iPhone).</strong> Some sources opened with a few lines about which file they came from, as if somebody had said them. Those lines are gone from the page, from search, from what the assistant reads and from what you copy.</li>
+<li><strong>A source no longer gets stuck on "transcribing" (Mac).</strong> If the app closed while one was being read, it said so for good and couldn't be asked again.</li>
+<li><strong>Tables open at once, with their rows in them (Mac).</strong> A table used to open as an empty page, and the rows flashed in a moment later. Rest the pointer on a table and its page is now made ready, so a click just shows it.</li>
+<li><strong>A contact no longer claims notes that don't name them (Mac).</strong> Someone saved as a single letter, like "a", was shown as mentioned in nearly every note. Single letters are now ignored, and a one-word name only counts where it is written with a capital.</li>
+<li><strong>Opening a contact with a lot of notes is quick (Mac).</strong> The app could stop for several seconds while it listed them all. It now shows the first six, with Show all for the rest.</li>
+<li><strong>No text hidden under a table (Mac).</strong> In a long note, a table could be laid out one row too short, with the text below it sitting under its last row until you typed nearby.</li>
+<li><strong>The first word of a sentence stays with the person who said it.</strong> In a recording of people in one room, a new speaker's first word or two ("Okay," or "The") was often left on the end of the person before, and sometimes a last word went to the person after. New transcripts change speaker between sentences instead. For a recording you already have, choose Re-run Speakers Now.</li>
+<li><strong>Clicking the waveform while it is paused moves the marker straight away (Mac).</strong> The recording did move, but nothing showed it until you pressed Play.</li>
+<li><strong>Moving a locked note never replaces another copy of it.</strong> If two devices had each locked their own copy of a note, putting one in the other's folder wrote over it. Both are now kept, and so are their recordings.</li>
+<li><strong>What you add to a note goes to that note (Mac).</strong> After you had opened another note first, a file dropped into the note on screen was stored with the earlier one, and a tag, person, folder or type you typed was added there too. Everything now goes to the note you are looking at.</li>
+<li><strong>Typing under a heading no longer makes the line jump (Mac).</strong> Click the empty line below a heading and the line opens up a little; type, and your words stay exactly where the caret was. The same goes for the new line you get by pressing Return at the end of a heading.</li>
+<li><strong>Text sits closer under its heading (Mac).</strong> There is a small gap now, half what it was, so a heading and its text read as one. It is the same whether you got the text there with Return or Backspace, for plain and bold text alike, and when you next open the note.</li>
+<li><strong>The caret changes height far less around headings (Mac).</strong> It used to more than double on its way from a paragraph to a title. It is now the same height on all ordinary text, and on a heading only as much taller as the letters are.</li>
+<li><strong>Folded headings show one number, not two (Mac).</strong> If you folded a heading and then the one above it, the hidden heading's number stayed in the margin on top of the other, and could take its click. Now only headings you can see have a number.</li>
+<li><strong>The page stays still while you write in a long note (Mac).</strong> In a note of fifty thousand characters or more, typing, deleting, pressing Return or clicking could move the text by a line, by half a screen, or far up the note. The line you are on now stays where it is, including while tables and pictures further up are still being drawn.</li>
+<li><strong>Wrapped paragraphs stay wrapped as you type (Mac).</strong> Text pasted with a line break at the end of every line used to fall back to those short lines at the first letter you typed in it.</li>
+<li><strong>A note no longer re-wraps a moment after it opens (Mac).</strong> If your Mac always shows scroll bars, the text could be set a little narrower just after you opened a note, and lines moved as you read.</li>
+<li><strong>Clicking a link or bold words no longer shifts the page (Mac).</strong> They show their marks while you are in them, which can make a paragraph a line longer or shorter. What is above it, or what is below it, now stays exactly where it was.</li>
+<li><strong>Typing at the bottom edge scrolls by just enough (Mac).</strong> It used to jump half a page. Return in a list at the bottom now shows the new line at once.</li>
+<li><strong>Click at the end of a link and your words go after it (Mac).</strong> They used to go inside the link and change where it led.</li>
+<li><strong>Starting a code block no longer turns the rest of the note into code (Mac).</strong> Type three backticks on a line of their own and the block now closes itself below. Type three more on its last line to step out.</li>
+<li><strong>A table with no rows under its headings no longer leaves a gap (Mac).</strong></li>
+<li><strong>Typing in a table cell no longer moves what is below the table (Mac).</strong> The first letter pushed the rest of the note down a hair, and it came back when you left the cell.</li>
+<li><strong>Type a table row by hand (Mac).</strong> Type <code>|</code> on the line under a table and a new row opens, ready to write in; the next <code>|</code> goes to the next cell, and Return starts another row. What you typed after the first <code>|</code> used to land on a new line below.</li>
+<li><strong>A heading far down a long note shows its number in the margin when you jump to it (Mac).</strong> It could stay blank until you moved off the heading and back.</li>
+<li><strong>Rows copied on Windows paste into a list as rows (Mac).</strong> They used to land in one row, run together. Pasting from a spreadsheet also no longer empties the cell just below what you pasted, and a cell with a line break inside stays one cell.</li>
+<li><strong>One note edited on two devices stays one note (Mac and iPhone).</strong> Change different parts of a note on two devices before they sync, and both changes now end up in the one note. Sync used to keep two notes every time. If you both changed the same line, you still get both versions, so nothing you wrote is dropped.</li>
+<li><strong>Moving or renaming a note keeps it the same note in Sync (Mac and iPhone).</strong> A note you moved to another folder or renamed used to reach your other devices as one note deleted and a new one made. Now it simply moves there: it keeps its older versions, a change made on another device meanwhile ends up in it, and nothing lands in the Bin.</li>
+<li><strong>A locked note no longer comes back unlocked from a rename (Mac and iPhone).</strong> If you locked a note on one device while another had renamed or moved it and not synced yet, the renamed one stayed unlocked on both. Now it is locked too, as a copy of its own, so the new name isn't lost either. The same goes if you had just made another note with that name.</li>
+<li><strong>A note you lock stays locked (Mac and iPhone).</strong> If another device had edited, renamed or moved a note just before you locked it, the note used to come back unlocked beside the locked one. Now it is locked everywhere, and the other device's edit is kept as a locked copy. If your locked notes haven't been unlocked on this device, the edit waits until they are, and Sync tells you.</li>
+<li><strong>A note you unlock stays unlocked (Mac and iPhone).</strong> Taking the lock off a note while another device edited it used to bring the locked one back. Now it stays unlocked, and the other edit is kept as a locked copy.</li>
+<li><strong>A note locked on two devices at once is one locked note (Mac and iPhone).</strong> If they had different text, the other version used to stay hidden in your vault. Now you see it, as a locked copy. The same goes for a note you unlock and lock again while another device is editing it.</li>
+<li><strong>A note that's open when you lock it elsewhere stays locked (Mac and iPhone).</strong> If one device had the note open just as you locked it on another, its last save could put the unlocked note back on all your devices. Now that last save is kept as a locked copy.</li>
+<li><strong>No stray copies from a save or a sync cut short (Mac and iPhone).</strong> Very rarely, a note caught as it was being saved, or a sync stopped part way through a file, left an extra file with a long, odd name, which went to your other devices, even for a note you had just locked. It doesn't any more.</li>
+<li><strong>Typing isn't lost when a note is locked on another device (iPhone).</strong> If you were typing in a note on your iPhone as you locked it on another device, the last few words could be lost. Now they are kept as a locked copy. If your locked notes haven't been unlocked on the iPhone, they wait until they are, and Sync tells you.</li>
+<li><strong>An interrupted sync picks up where it stopped (Mac and iPhone).</strong> Notes that had already arrived when a sync was cut off could come back after you locked, moved or deleted them on another device. They don't any more.</li>
+<li><strong>Stopping sync no longer loses an edit that's waiting (Mac and iPhone).</strong> An edit kept aside until your locked notes are unlocked was deleted if you stopped syncing first. Now it's there when you sync that vault again.</li>
+<li><strong>Moving a big folder syncs straight away (Mac and iPhone).</strong> Moving more than half your notes at once used to be held back for a while as a possible accident.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake-1.0.71.zip" length="94226328" type="application/octet-stream" sparkle:edSignature="mPNDIIxLrG20NzTuX3MaVnSgvDxMiDdWROOCUL0Zdzaq8Ud106uUyWuQ6D2Rsn1wuFr6fD+S0N8iV9XWQ9cUBw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake193-192.delta" sparkle:deltaFrom="192" length="12129158" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="apmulDEDXPb86Qju719N10L/fgCIp+0zf9cwMWlZnJ/2HC32HIDqfYXH8saZK2iVzTnvZrL9C2ZV4rzp3vaVBA=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake193-191.delta" sparkle:deltaFrom="191" length="12427850" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nZLjpUku4s2nMIU6bAC/9RU5PlLBXsJekRZ2h71vo/ALVDeM2AjAQHLqgIzmoimu6f+w/2HbvqAouhHH2HXgCQ=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake193-181.delta" sparkle:deltaFrom="181" length="18522446" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2MI7Q9NvqoZlA4krBb0CsYXBsjN0TQF4fzujWgRztesYlr8RP57ZFWBHIOSVQvTGctm2pU25MVljbPw8nxWtCQ=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake193-158.delta" sparkle:deltaFrom="158" length="45857202" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9ZM6pdIGOP2w7b+Ssvmk9skqfvlhtCJ6zXEAvp6XJ+M4AYo42Ger+xOeIHVHah0cKC3D/tYXW3d2F8s+jupOCQ=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake193-144.delta" sparkle:deltaFrom="144" length="46280946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="v3rKDgWzmYimcCpO54uPj94DdvF/pEwkSLamzMfaEvTFxrb7sq78Ff38wjcBkGS/ou1y0kLZdD79iBFgHYCLBA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.70</title>
             <pubDate>Thu, 24 Dec 2026 11:59:09 +0000</pubDate>
             <sparkle:version>192</sparkle:version>
@@ -190,210 +275,6 @@
                 <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake191-144.delta" sparkle:deltaFrom="144" length="45285838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="v360HACdlrUniVFIaeZkr5fAPgfAN+3ETxJ1CAnPr5w+z61JEzibnVq3bl58o/8rsLQI1LBFgpHKNNX6zLpHDA=="/>
                 <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake191-139.delta" sparkle:deltaFrom="139" length="45490826" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wZqnEL4BimGQ1Nlj+s2CnGpmtOZs5BNP9yxJx27KCCMvWRJBe4rJzZMPSPh/r/H4iX0bSxyFNomXYMpaAgjqBg=="/>
                 <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake191-138.delta" sparkle:deltaFrom="138" length="45590974" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="llpzThN1if8CK5sG7Rq6c3fS55jZk2la0UD9eSBOdYQq20bN6NX4kYaJgGHsTtge7XGnN2WLjvwBvPOlpFWrDg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.59</title>
-            <pubDate>Sat, 05 Dec 2026 00:50:34 +0000</pubDate>
-            <sparkle:version>181</sparkle:version>
-            <sparkle:shortVersionString>1.0.59</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>1.0.59 · Prices in your currency, plainer words</h3>
-<h4>Added</h4>
-<ul>
-<li><strong>Drag files out of Sources (Mac).</strong> Drag a file, or a whole selection, from the Sources page straight onto the Desktop or into any Finder folder. It always lands as a copy with its own name, and the original stays in your vault. A file that isn't downloaded to this Mac yet is fetched first, so you never get an empty file.</li>
-</ul>
-<h4>Changed</h4>
-<ul>
-<li><strong>Prices in the currency you pay in.</strong> The Mac app writes MindLake's prices the way checkout charges them: euros in the euro area, dollars in the US and pounds everywhere else, in your language's own style. Before, every language read pounds.</li>
-<li><strong>Clipboard history starts off.</strong> The command bar's clipboard history (/clip) now waits until you turn it on in Settings ▸ General ▸ Command bar. A Mac that already keeps one carries on as before.</li>
-<li><strong>Dates and numbers your way.</strong> The task date list and the command bar's sums and conversions follow your region's way of writing dates and numbers.</li>
-<li><strong>Plainer words.</strong> The Brain settings are now You &amp; Memory, the AI jobs read "Assistant" and "Learn new words", Help's examples are general ones, and on iPhone the transcription choices say what they do: built in, best on this iPhone, or on your Mac.</li>
-<li><strong>Settings show what applies to you.</strong> Teleprompter settings hide while the notch is off, the vault's permission row shows only where macOS guards its folder, the note about MindLake appearing twice in System Settings shows once that can happen, and a phone number's message button needs its app on your Mac. On iPhone, Rebuild from Vault and Move loose notes are under Troubleshooting.</li>
-</ul>
-<h4>Fixed</h4>
-<ul>
-<li><strong>Your site's settings say when they can't load.</strong> Settings ▸ Publishing says when it couldn't reach your site, with Try Again, instead of promising an update; an account that has not published yet can set its site's look straight away.</li>
-<li><strong>Tidier task cards on the Mac.</strong> A card's date, priority, tags and people sit right under its words instead of at the bottom past a gap, wrap into even lines with nothing left alone on a line, and the note it lives in shows once, at the top. A name at the end of a task shows as its person chip rather than being repeated in the title, in the lists too.</li>
-<li><strong>A snappier Mac app.</strong> Notes open and switch faster (long notes up to twice as fast), typing in long notes is smoother, the Sources page no longer stutters while tags are being suggested, and two small freezes, one at launch and one every few minutes, are gone.</li>
-</ul>
-<h3>1.0.58 · See what will convert before it does</h3>
-<h4>Changed</h4>
-<ul>
-<li><strong>See what will convert before it does (iPhone).</strong> Tapping "Convert documents to notes" now lists each plain file first, with its folder and opening lines, and a tap shows the whole file. Convert turns the ready ones into notes. A file that has the same name as a note already in its folder stays as it is, says why, and opens that note so you can compare. Before, the tap could do nothing with no reason given.</li>
-<li><strong>The Mac says why a document didn't convert.</strong> Converting from a folder's right-click menu now tells you when a file was skipped because a note with the same name is already there.</li>
-</ul>
-<h3>1.0.57 · Better tag suggestions on older iPhones</h3>
-<h4>Fixed</h4>
-<ul>
-<li><strong>Better tag suggestions on iPhones without on-device AI.</strong> Now that your tags have meanings, the closest-in-meaning suggestions were pulling most files toward the same couple of tags. They go by each tag's own words again.</li>
-</ul>
-<h3>1.0.56 · Tag suggestions that read the file</h3>
-<h4>Added</h4>
-<ul>
-<li><strong>Tag suggestions that read the file.</strong> When a picture or PDF gives no clear sign of its tag, MindLake now reads it on your Mac or iPhone and picks from your vault's own tags, never a new one. Nothing leaves your device. These show as "Not sure" with their reason, so you can check before you tag; only suggestions from your notes and folders show plainly. A folder named after a tag no longer suggests that tag on its own. Turn AI off and suggestions come from your notes, folders and the words in each file.</li>
-<li><strong>Review tag suggestions on iPhone.</strong> Sources has a Suggestions filter: swipe right to tag, left to skip, or Tag All for a run of the same suggestion. Your files are read a few a minute while MindLake is open and overnight while charging, never on battery in the background. Read All and Tag All keep going with their progress shown if you leave the app. Settings ▸ Sources turns the reading and the overnight run off.</li>
-</ul>
-<h3>1.0.55 · Sources take their notes' tags</h3>
-<h4>Added</h4>
-<ul>
-<li><strong>Sources take their notes' tags.</strong> A picture, PDF or recording now shows the tags of the notes that use it, a little fainter than its own, on Mac and iPhone. Filtering and search go by them too. Change a note's tags and its files follow; nothing is written to the files.</li>
-<li><strong>A tag offered as you add a file.</strong> A scan, photo or recording you have just added to a note shows a suggested tag beside it in the note's Sources, worked out on your device from its folder and what is in it. One tap tags it, or skip it and it won't be offered again. On iPhone it shows in the note's Sources and in the file's viewer.</li>
-<li><strong>First drafts of what your tags mean.</strong> Settings ▸ Tags &amp; Folders now drafts a meaning for each of your tags that has none, from the words its notes share. Edit opens on the draft, so taking it is one press of Save, and the meanings you write help the tag suggestions find the right files.</li>
-</ul>
-<h4>Changed</h4>
-<ul>
-<li><strong>Tag sources skips files that already take tags from their notes</strong>, so its cards are only for files no tagged note uses.</li>
-</ul>
-<h3>1.0.54 · Tag your sources</h3>
-<h4>Added</h4>
-<ul>
-<li><strong>Tag your sources.</strong> Organise has a new Tag sources job that suggests your vault's own tags for pictures, PDFs, videos and recordings: from the notes that use them, the folder they sit in, or what is in them, read on your Mac. Each card says why, nothing is tagged until you press Tag, and a run of the same suggestion is one card you can tag all at once. The tags sync with your vault, so your other devices see them.</li>
-<li><strong>Sources shows and filters by tag.</strong> Each picture or file wears its tags, a tag menu narrows the grid to one, and search finds files by their tags. On iPhone, Sources filters by tag too.</li>
-</ul>
-<h3>1.0.53 · Scans always reach their note</h3>
-<h4>Fixed</h4>
-<ul>
-<li><strong>Scans always reach their note.</strong> A scanned document now lands in the note you scanned it from, in the text and in its sources, even if you go back, leave the app or it closes before the scan has finished saving; anything left half done is finished the next time you open MindLake. On the iPhone.</li>
-</ul>
-<h4>Changed</h4>
-<ul>
-<li><strong>Scan Document is easier to find.</strong> It now sits at the top of a note's ⋯ menu, with Record and Add Source. On the iPhone.</li>
-</ul>
-<h3>1.0.52 · Headings sit on what follows</h3>
-<h4>Changed</h4>
-<ul>
-<li><strong>No gap under headings.</strong> A blank line under a heading no longer leaves a big space, so a heading sits right on its list or paragraph. Put the cursor on that line and it opens up to type in. On the iPhone.</li>
-</ul>
-<h3>1.0.51 · Take notes while it records</h3>
-<h4>Changed</h4>
-<ul>
-<li><strong>Type notes while a meeting records.</strong> Recording a meeting, from the Schedule, its "starting now" notification or Record in a note's menu, now opens the note and records inside it, with the time and Stop along the top. Type away; after Stop the transcript lands in the same note. Leave the note and a small pill on your notes list takes you back. On the iPhone.</li>
-<li><strong>Lists look calmer on the iPhone.</strong> Checkboxes are a touch bigger with a lighter outline, and bullets, numbers and checkboxes sit further in from the left edge of the note.</li>
-</ul>
-<h3>1.0.50 · Record meetings from the Schedule</h3>
-<h4>Added</h4>
-<ul>
-<li><strong>Record a meeting straight from the Schedule.</strong> A meeting that's about to start or under way has a record button on it: one tap and it records into that meeting's own note, titled after it with its people on it. Any other event records from its long-press menu. On the iPhone.</li>
-<li><strong>Get told when a meeting starts.</strong> Turn on Settings ▸ Meetings ▸ Remind me when a meeting starts and you get a notification as each meeting in your calendar begins. Tap it and the recording starts. On the iPhone.</li>
-</ul>
-<h3>1.0.49 · Long chat answers open straight away</h3>
-<h4>Fixed</h4>
-<ul>
-<li><strong>Chats with a long list of tasks open straight away and scroll smoothly.</strong> An answer that listed dozens of your tasks could take ages to open on the iPhone and made other chats judder, because every line was matched against all your tasks again each time the chat redrew. Each line is now matched once. On the iPhone.</li>
-</ul>
-<h4>Changed</h4>
-<ul>
-<li><strong>Recording a call no longer upsets your mic in the call itself.</strong> When the call's sound paused for a moment, MindLake used to rebuild its capture on the same microphone your call was using, which could make your voice break up for the other side. It now keeps listening and fills the pause from the mic, and only rebuilds if the call's sound stays away for a long while. On the Mac.</li>
-<li><strong>A take MindLake stopped by itself now says "Stopped" right beside the note's record button.</strong> Hover for what happened, click to clear it. Right-click still shows the full recording in Finder when its end was cut off. On the Mac.</li>
-<li><strong>The bar above a note always stays on one line.</strong> As the note gets narrower, say with the chat panel open, its items fold down instead of wrapping: attendees, tags and sources become a glyph and a number, the date drops its year, a long folder name shortens, and the least used buttons move into the ••• menu. On the Mac.</li>
-</ul>
-<h3>1.0.48 · Event names read right everywhere</h3>
-<h4>Fixed</h4>
-<ul>
-<li><strong>No more odd box in event names anywhere in the app.</strong> An apostrophe a calendar sent in the wrong form ("directors" followed by a box) now shows as an apostrophe in the Schedule, in notes made from events and everywhere else an event's name appears, not just on the Today widget. On the Mac and iPhone.</li>
-</ul>
-<h3>1.0.47 · Days stand apart on the Today widget</h3>
-<h4>Changed</h4>
-<ul>
-<li><strong>Days are easier to tell apart on the Today widget.</strong> Each day's square is lighter the more you have on, in four steps, so a packed day, a light one and a free one read apart at a glance, in the tinted and clear home screens too. Days gone are a little dimmer, and an event that runs for weeks (a deadline window, a trip) marks only its first and last day instead of shading the whole month.</li>
-<li><strong>A bigger date on the Today widget.</strong> The day number fills the side of the widget under the month and weekday, and the calendar uses only the weeks the month needs, so its days are taller.</li>
-<li><strong>Today's list uses the whole width of the Today widget.</strong> Only Tomorrow makes room for the +.</li>
-</ul>
-<h4>Fixed</h4>
-<ul>
-<li><strong>No more odd box in event names on the Today widget.</strong> An apostrophe a calendar sent in the wrong form ("directors" followed by a box) shows as an apostrophe again.</li>
-</ul>
-<h3>1.0.46 · Ready for App Review</h3>
-<h4>Changed</h4>
-<ul>
-<li><strong>Ready for App Review.</strong> Nothing new to try on your iPhone in this build: it's the one going to App Review for the first App Store release.</li>
-</ul>
-<h3>1.0.45 · Listening starts straight away</h3>
-<h4>Changed</h4>
-<ul>
-<li><strong>Listening starts straight away.</strong> A note being read aloud now starts playing after its first sentence instead of when the whole note is done, and carries on as the rest is made. Pause it from the bar while it's still being read; when it's finished the usual player picks up where you are. On the Mac and iPhone.</li>
-</ul>
-<h3>1.0.44 · Busy days stand out</h3>
-<h4>Changed</h4>
-<ul>
-<li><strong>Busy days stand out on the Today widget.</strong> Days with something on are a solid square in bold, quiet days only a faint one, and the difference holds in the tinted and clear home screens too.</li>
-<li><strong>A bigger + on the Today widget, and it adds a task.</strong> It opens your Tasks with the add box ready to type into.</li>
-</ul>
-<h3>1.0.43 · Locked notes keep their audio</h3>
-<h4>Changed</h4>
-<ul>
-<li><strong>Lock a note from the note itself, on the Mac.</strong> Lock Note is now in a note's ••• menu and in the right-click menu of the notes list, not only in Format. On a locked note the same place offers Remove Lock.</li>
-<li><strong>Each voice model says how it runs on your Mac.</strong> The cards in Settings ▸ Local Voice now say whether the model runs well, slowly or poorly on this Mac, in place of a general "may slow this Mac" warning.</li>
-<li><strong>Locking a note keeps its read-aloud audio, locked with it.</strong> The audio used to be deleted; now it's sealed along with the note. While your locked notes are unlocked it still plays, and removing the lock brings it back as it was. On the Mac and iPhone.</li>
-</ul>
-<h3>1.0.42 · Choose how a note sounds</h3>
-<h4>Added</h4>
-<ul>
-<li><strong>Choose how a note sounds, from its audio bar, on the Mac.</strong> The bar's ••• menu now offers Read Aloud (One Voice) or a Mini Podcast about the note of about 2, 5 or 10 minutes, with a tick on the one you're hearing. Picking the other asks first, then replaces the note's audio. The menu also says who's speaking, with Change Voices… to pick others.</li>
-</ul>
-<h4>Fixed</h4>
-<ul>
-<li><strong>Cancel works straight away.</strong> Cancelling a read-aloud or a podcast puts the bar back at once, and the note keeps the audio it had. On the Mac.</li>
-<li><strong>Read aloud is one voice.</strong> A note that looks like a conversation is read in your reading voice all the way through; only mini podcasts use two hosts. On the Mac and iPhone.</li>
-</ul>
-<h3>1.0.41 · A natural voice</h3>
-<h4>Added</h4>
-<ul>
-<li><strong>A natural voice to download, on the Mac.</strong> Settings ▸ Local Voice now starts with the voice model: the built-in voice, light and quick, or a natural voice you can download (about 2 GB) that sounds more like a person reading, starting with Ivy, a warm British voice. It needs about 4 GB while it reads, so on a Mac with 24 GB or less the card says it may slow things down. Pick which one reads your notes and hosts your podcasts, and remove it any time.</li>
-<li><strong>Make a voice from a recording, on the Mac.</strong> With the natural voice downloaded, New Voice from a Recording… finds the clearest stretch of one person talking, writes down what they say for you to check, and makes a voice you can name, preview and use for reading notes or as a podcast host. You confirm you have permission to use the person's voice, and it stays on your Mac.</li>
-</ul>
-<h4>Fixed</h4>
-<ul>
-<li><strong>Read aloud says just what you wrote.</strong> Listening to a note no longer starts by saying its title; a note with nothing written in it still says its title. On the Mac and iPhone.</li>
-</ul>
-<h3>1.0.40 · Listen to your notes</h3>
-<h4>Added</h4>
-<ul>
-<li><strong>Listen to a note.</strong> Click the headphones on a note (or pick Read Note Aloud) and MindLake reads it to you in a natural voice, on your device. Select some text first to hear just that part. The audio is kept with the note under its own player, and each word lights up in the note as it is said. When you change the note, the player says it is out of date and one click reads it again. Read-aloud audio is never treated as a recording: it is not transcribed, shrunk or listed in Sources, and locking a note removes it. On iPhone, Read Note Aloud is in a note's ••• menu, and audio read on one device plays on the other.</li>
-<li><strong>Mini podcasts from your notes.</strong> Right-click a note, a folder, a tag or a few selected notes and choose Make a Mini Podcast to hear two hosts talk them through for about 2, 5 or 10 minutes. The AI writes the conversation into a new note that links back to the notes it came from, then two different voices record it while you carry on, with progress and a Cancel button. Edit the script and it can be recorded again. On iPhone, Make a Mini Podcast is in a note's ••• menu.</li>
-<li><strong>Pick the voices.</strong> Settings ▸ Local Voice ▸ Listen and podcasts on the Mac, or Settings ▸ Listen and podcasts on iPhone, sets the reading voice (the first host), the second host and the reading speed, with a preview for each voice.</li>
-</ul>
-<h3>1.0.39 · A new Schedule on iPhone</h3>
-<h4>Changed</h4>
-<ul>
-<li><strong>A new Schedule on iPhone.</strong> Your calendar now reads as an agenda: each day has its weekday and date on the left and its events stacked beside it as blocks in their calendar's colour, with the time and place underneath. Weeks are marked as you scroll, empty days take no room, and it opens on today with a line showing where now falls. Tap the month at the top to jump to any date, tap the date button to come back to today, and search your events by title, place or person. Birthdays get a little celebration of their own, and meetings with a note show it, with a waveform when they were recorded; tap one to open its note.</li>
-</ul>
-<h4>Added</h4>
-<ul>
-<li><strong>Add events from your iPhone.</strong> The + on the Schedule takes an event the way you would say it, like "Lunch with Sam Friday 1pm at the café", and fills in the day, time and place as you type. Check it, pick a calendar and add it.</li>
-</ul>
-<h3>1.0.38 · A cleaner Tasks screen</h3>
-<h4>Changed</h4>
-<ul>
-<li><strong>A cleaner Tasks screen on iPhone.</strong> One bar at the bottom: search, with a + beside it that turns it into the add box ("Pay invoice tomorrow !high" still sets the date and priority), and back to search once you're done. Rows are quieter: just the task and its day until you tap it, then the date, priority, owner, tags and note open underneath, each one tappable to change. Square tick boxes that tick with a little bounce, and the row stays a moment so you see it go.</li>
-<li><strong>Tasks on iPhone read like your notes.</strong> Names show as name pills, <code>!</code> <code>!!</code> <code>!!!</code> in their colours, and dates as words ("today", "Friday") coloured by how soon they are.</li>
-<li><strong>The iPhone's task filter matches the Mac's.</strong> Group by and sort, show completed, when added, priority, folder, tags and people, plus two new ones on both: when tasks are due (overdue, today, this week, later, no date, backlog) and, on iPhone, which note they're in.</li>
-</ul>
-<h3>1.0.37 · Videos play in the note</h3>
-<h4>Added</h4>
-<ul>
-<li><strong>Videos play right in the note.</strong> Click a video shown in a 16:9 frame, at full width or as a big tile (tap it on iPhone) and it plays where it sits, with a scrubber, sound and a full screen button. Click the picture to pause. On the Mac a double click still opens the separate player. It pauses as you scroll away and stops when you leave the note, and only one plays at a time.</li>
-<li><strong>The Mac chat can move things.</strong> Ask it to move notes, recordings, pictures and other files, or whole folders, and it shows you the list, from where to where, before anything moves. Nothing moves until you say Move. Links and embeds follow, a note's recording and word timings go with it, audio protection follows, nothing is deleted, and one Undo puts the whole batch back. Original files kept in Sources only move when you ask for that by name, and notes leave the Inbox only when you ask.</li>
-</ul>
-<h4>Changed</h4>
-<ul>
-<li><strong>Soft sides instead of black bars.</strong> A portrait clip or photo in a 16:9 frame now sits on a blurred, dimmed copy of itself rather than black bars, paused or playing.</li>
-</ul>
-<h4>Fixed</h4>
-<ul>
-<li><strong>Clicking in the menu bar panel takes you there.</strong> Picking a note, task, contact or source, the logo or New note now brings MindLake to the front on that item and closes the panel, instead of sometimes opening it behind the app you were in.</li>
-<li><strong>A note moved into a brand new folder takes its recording with it straight away.</strong> The recording used to stay behind in the old folder until the note was next saved.</li>
-<li><strong>No more page-sized gap under a heading on the Mac.</strong> A blank line left under a heading used to add a whole extra line on top of the heading's own space; now it folds into that space, so the heading, its gap and the text read as one. Type on that line and it becomes a normal line again.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake-1.0.59.zip" length="91237410" type="application/octet-stream" sparkle:edSignature="ELXpuNdb/8jhsRf2hGWZVQHuyFf26bIyv5iqe7skQPL2GQkPDGk0xURFoARvAA/V6Es4TqvshhAar5QwieOBAQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake181-158.delta" sparkle:deltaFrom="158" length="42145926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MqbDPkUTWX+ddsxP6Slo1ELqMoDHGaQYtjVeopblT0AU/4HQ2fKiUdIpPiYVT0qxWEeoXnPc0G9x/kDNmtBYCQ=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake181-144.delta" sparkle:deltaFrom="144" length="42612778" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AN2TAMHzRyGmBADisMmkSVlUi8YtjYiGQ/uAwDdQ6utywoWUHgaRZDYb/Uh/vFyhBui1owcSZvqrdaEw8upwBA=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake181-139.delta" sparkle:deltaFrom="139" length="42923158" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9evxSLWk9Gc5to8jSZA8Alt83wIOXz6wlWe0aDIursVAqDlcH+wUT9PX8P5rzHzUlOfeT9mWhsCqe/KuHikHDQ=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake181-138.delta" sparkle:deltaFrom="138" length="42920246" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VYnpGF1+tAGhPr80yBR/efCviayv4tziYSmgR0aDj6bz+I8hJpal/s6pSRNUTAv4KBV8c2BWWa8r29CITTG7Dg=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake181-137.delta" sparkle:deltaFrom="137" length="43172978" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/c/wg/zGu8O9uG4DgEctAoc/CxizbX11T/Abqeslb8TDXZ+kKnXyaN4jFScnlZD4VzullDEyB8KOV26DFcz7Bw=="/>
             </sparkle:deltas>
         </item>
     </channel>
