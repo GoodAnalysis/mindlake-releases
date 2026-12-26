@@ -3,6 +3,37 @@
     <channel>
         <title>Mindlake</title>
         <item>
+            <title>1.0.72</title>
+            <pubDate>Sat, 26 Dec 2026 00:51:46 +0000</pubDate>
+            <sparkle:version>194</sparkle:version>
+            <sparkle:shortVersionString>1.0.72</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>1.0.72 · A lock that loses nothing</h3>
+<h4>Fixed</h4>
+<ul>
+<li>The welcome's dictation practice hears you every time. With dictation already on for every app, holding the key could start and end the practice in the same instant, and nothing showed. A pause for thought no longer ends it while the key is still held.</li>
+<li>When the practice gives no words it now says why: the key was let go too soon, the microphone is muted or too quiet, or something else failed. It offers another microphone where that would help, and lets you carry on after two tries.</li>
+<li>The welcome's speech recognition download no longer looks stuck at the end or fills twice. It says when it has downloaded and is being made ready, and you can carry on meanwhile.</li>
+<li><strong>Locking a note now locks everything its recording says (Mac and iPhone).</strong> The word timings kept beside a note's recording, with every word and the speakers' names, stayed readable in your vault after a lock. They are now locked with the note, on all your devices, and come back when you take the lock off. For notes you locked before, it happens the next time you unlock your locked notes. A copy of a recording's text that MindLake kept in its own files, outside your vault, goes too. The recording itself still isn't encrypted.</li>
+<li><strong>The Sources page no longer reads out a locked note's files (Mac).</strong> Extract Text on a file in a locked note saved its text unlocked beside it. The page doesn't offer it for a locked note any more.</li>
+<li><strong>Locking a note never leaves its words on one device only (Mac, iPhone and Windows).</strong> With your sync storage full, or the connection lost half way, the readable copy could leave your other devices before the locked one had been stored. Now it stays there until the locked one is safely up.</li>
+<li><strong>A lock waits for a recording to finish (Mac and iPhone).</strong> Locking a note while it was still being recorded, transcribed, trimmed or (on the Mac) written up could lose the new words. MindLake now says it is busy, and you lock it when that is done.</li>
+<li><strong>The last thing you typed is kept when a lock goes on or comes off (Mac and iPhone).</strong> A line typed in the moment before, or while the lock was being put on, could be missing afterwards. On the Mac the same goes for when your locked notes close again.</li>
+<li><strong>Taking a lock off can't lose the note (Mac).</strong> With the disk full, the locked copy could go without the readable one having been saved. The note now stays locked until it has been.</li>
+<li><strong>A locked note always opens (Mac, iPhone and Windows).</strong> One that another program had saved, without a title at its top or with other line endings, could refuse to open once it was locked, though every word was there. It now opens, with a title from its file's name or its first line.</li>
+<li><strong>A locked note keeps hold of its recording (Mac).</strong> If you quit soon after locking a note, or locked it on another device, the note could open without its recording, and taking the lock off left the recording behind under a code for a name. Notes already like that find theirs again.</li>
+<li><strong>Editing a locked note no longer loses its sources (Mac and iPhone).</strong> After an edit, the note's list of sources and its link to a calendar event were gone once you took the lock off on another device. They now stay with the note, and its sources show on the Mac while your locked notes are unlocked. If a note already lost its list, edit it or take its lock off on the device you locked it on and the list comes back. The files themselves were never touched.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake-1.0.72.zip" length="94467521" type="application/octet-stream" sparkle:edSignature="JRnbjhMNrnRoMZsB6AvZ08Qtlw2VoBTarm+/aHWbgU7PlQT8S0PnfSf2nu3oQNmuOj8vDNy03lcQMDu0PP1OAw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake194-193.delta" sparkle:deltaFrom="193" length="8500882" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="P8R3cTmYgYj+CPjD8c8XDIQeEw9eRSNbMaVOGHTHj8vaYkperWYTMnBeLFjAeTb3ard0HedHp7fvgqK/nAraAQ=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake194-192.delta" sparkle:deltaFrom="192" length="12610418" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="H6KJI0edBuzvLvE7FG5lOpUwtHnyhtvu8tPKpAG/U3K9Wgk2bj7tz4zSnVR95ST3RPnJsT6p6lZ/pMGZ+RivDQ=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake194-191.delta" sparkle:deltaFrom="191" length="12972926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="eBzHM4Z5nj3IKXwheg5VoHxGP75J02TBiGiuiau/WNjMbmPBu9jBjZT+VqgQDEO2DPVseUXNqcjVDUMZ9m9CDA=="/>
+                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake194-158.delta" sparkle:deltaFrom="158" length="46120438" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SSlURfo3730HAarpq2HgVJLqNNg1g+t08WAqstCt0mLXJ46wzP5ELjFf7Ph1IvDkIdtRQK+2/hPqgOPPxdTaCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.71</title>
             <pubDate>Fri, 25 Dec 2026 12:53:45 +0000</pubDate>
             <sparkle:version>193</sparkle:version>
@@ -120,161 +151,6 @@
                 <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake192-158.delta" sparkle:deltaFrom="158" length="44950442" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IF9ikAlNS2WY7VQhTaSvC7wgOI0vJL7jz7c1bEZcNSBgFQgZFkKqwi4Tzt6huwOtWMdN2pPjAGosCb2Z4mYLAQ=="/>
                 <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake192-144.delta" sparkle:deltaFrom="144" length="45360454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="X1mR2DPPlOpwhB2I3IAFrvNsTQ5G075TBgZVYxpivY0aJNtyw/F/8uNmLxKwVaoCd8bDWkG5NfVhLZcZyrPLDw=="/>
                 <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake192-139.delta" sparkle:deltaFrom="139" length="45630978" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4lGxzo6g1srf9ts81V+zA9QJ4XNZPufLXrQ9492tsjOaY6tDMoMKRa2lD/QR7xDZraTjpPvAyGhY2qF0wK/LAw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.69</title>
-            <pubDate>Thu, 24 Dec 2026 03:57:07 +0000</pubDate>
-            <sparkle:version>191</sparkle:version>
-            <sparkle:shortVersionString>1.0.69</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>1.0.69 · Recordings that can't be cut off, safer sync, and a faster Mac</h3>
-<h4>Changed</h4>
-<ul>
-<li><strong>Everyday clicks land at once (Mac).</strong> Folders, tabs, pages, filters, sorting, selection, pins, folding a group and pointing at a row used to slide or fade into place; now they are simply there the moment you click. The side panels, the notch and recording still move as they did.</li>
-<li><strong>Folders open faster (Mac).</strong> The note cards are drawn in a much lighter way and look just the same, so a folder full of them, or All Notes, comes up sooner after the click.</li>
-<li><strong>Tabs, All Notes and Tasks open faster (Mac).</strong> Going from tab to tab, back to All Notes or to Tasks no longer builds the page again each time. The notes list and Tasks also stay scrolled to where you left them when you look at another page and come back.</li>
-<li><strong>Search the list as you type (Mac).</strong> The notes list used to wait a moment after you stopped typing and then read every note again. It now narrows on every letter, and still looks in titles, notes, transcripts, people and lists.</li>
-<li><strong>The logo draws itself whole while the window opens (Mac).</strong> The line now draws the icon's rounded square too, not only the M and the water, and it's a bit smaller.</li>
-<li><strong>Every page is there the moment you click it (Mac).</strong> Schedule, Sources, Chats, Graph, Snippets, Organise and Recently Deleted are now kept ready, as All Notes and Tasks are, so going to one no longer shows it empty or loading first. Schedule opens on today with your week already in it.</li>
-<li><strong>Notes open faster (Mac).</strong> Opening a note no longer slows down with every page you have visited, and pressing its card starts getting it ready before you let go.</li>
-<li><strong>New files get names every device can hold (Mac).</strong> An attachment, canvas or import whose name has a character some computers refuse, such as a question mark, is now saved without it, so it can sync to all of them. Files already in your vault keep the names they have.</li>
-<li><strong>Contacts opens without the wait (Mac).</strong> It used to work out who everyone in your meetings might be before it would draw, just to show how many there are. The number is now counted out of the way.</li>
-</ul>
-<h4>Fixed</h4>
-<ul>
-<li><strong>A recording can no longer be cut off by its own microphone switching off (Mac).</strong> Every so often, when a microphone was turned off at just the wrong moment, MindLake closed on the spot, and whatever it was recording stopped there. It could happen as a call's sound came in, or after dictating. The microphone is now always switched off safely.</li>
-<li><strong>An AI that says no stays out of your notes (Mac and iPhone).</strong> When the AI wouldn't write up a recording, its "I'm sorry, I can't help with that" was saved in your note as the summary. Now nothing in the note is changed, and you're told what it said. On the Mac, Write Up All skips that note and carries on with the rest.</li>
-<li><strong>Sync never mistakes a folder it can't read for an empty one (Mac and iPhone).</strong> If MindLake couldn't open one of your folders, the notes in it could be taken for deleted and removed from your other devices. Sync now stops, and nothing in that folder is deleted anywhere.</li>
-<li><strong>Edits are safe while your vault's folder is away (Mac and iPhone).</strong> If the folder was empty for a while, because its disk wasn't connected or you were putting it back, edits from your other devices went into the empty one and were lost, everywhere, once the real one returned. Sync now holds off until your files are back.</li>
-<li><strong>Turning recordings on in Sync no longer deletes any (Mac and iPhone).</strong> A recording you had deleted on a device that wasn't syncing recordings was deleted from all your devices when you switched them on there. Now it comes back to that device instead.</li>
-<li><strong>Renamed and moved notes match on every device (Mac and iPhone).</strong> Renaming a note on one device while it was edited on another could leave you with two, and notes that swapped names, or were given the same one on two devices, could stay different on each. Changing only the capitals in a name could make a second copy too. Each stays one note, with one name everywhere.</li>
-<li><strong>Locking a note leaves no readable copy behind (Mac and iPhone).</strong> If you locked a note on one device after moving it on another, its unlocked text could stay behind on the second. It now goes from there too.</li>
-<li><strong>One big file no longer holds up the rest (Mac and iPhone).</strong> When your sync storage was nearly full, a single large file could stop the notes going up with it. Now only what doesn't fit waits. A file that grew too big to sync, and was then made smaller, also syncs again.</li>
-<li><strong>A very long name no longer stops sync (Mac and iPhone).</strong> One note or folder with a name too long for your device could keep everything else from syncing. Its name is now shortened to fit.</li>
-<li><strong>No more freeze in a narrow window (Mac).</strong> With the right-hand panel open, some window widths could leave the sidebar and the panel each making room for the other without end, and MindLake stopped responding. The panes now settle at every width.</li>
-<li><strong>Transcribe and Re-transcribe stay in Sources (Mac).</strong> Pressing either on a recording in Sources used to throw you out to whichever note you had open before. It now runs right there and shows how far it has got, or why it stopped.</li>
-<li><strong>Open files, canvases and task groups keep their tabs (Mac).</strong> They could close by themselves whenever any note saved. Now only a tab whose note or list has really gone closes.</li>
-<li><strong>A note's own recording says whose it is (Mac).</strong> Its details in Sources said it wasn't in a note yet, right above the note it belongs to.</li>
-</ul>
-<h3>1.0.68 · Recording that keeps going</h3>
-<h4>Fixed</h4>
-<ul>
-<li><strong>Command+C works on a window or full-screen screenshot again (Mac).</strong> The markup window that opens after one never took the keyboard, so Command+C, Command+S and Esc went to the app you were in and the shot just sat there. It now takes keys the moment it appears, and stays on top of the app you took the shot in instead of coming up behind it.</li>
-<li><strong>Ctrl+C now copies a fresh screenshot (Mac).</strong> On the capture card, a stacked shot and a pinned shot, Control+C copies the picture and puts the card away, just like Command+C; Control+S saves it. Before, Control+C did nothing and the card sat there until it faded. A stacked shot now takes Command+C and Command+S too while your pointer is on it.</li>
-<li><strong>Record no longer freezes the app (Mac).</strong> Clicking into MindLake to record a call could hang it for up to half a minute while it checked the notes you keep in step with a code folder, and quitting it then meant the same wait on the next launch. The whole check now runs in the background, and so does opening the microphone, so the window keeps answering while a recording starts. The microphone also opens first now, without waiting for the part that listens for the end of a meeting, which could hold it for 15 seconds.</li>
-<li><strong>Opening MindLake no longer waits for iCloud (Mac).</strong> When your other Mac had changed one of the vault's small settings files, the app could hang for 15 seconds or more as it opened, with no window, until the file came down. It now opens straight away and fetches it in the background.</li>
-<li><strong>Notes with long recordings open without a freeze (Mac).</strong> Opening a note with an hour or more of transcript could stop the app for several seconds, even in the middle of recording something else. Finding where each spoken word sits in the text is now many times faster, and the page is styled once as it opens, not twice.</li>
-<li><strong>Deleting a note while it is being transcribed no longer closes MindLake (Mac).</strong> If a note went while its recording was still being turned into words, the whole app could crash, and stop anything else it was recording. It now drops that one job and carries on.</li>
-<li><strong>Talking to the chat no longer freezes the window (Mac).</strong> Starting a voice conversation, and every turn after it, held MindLake still until the microphone was open, and again while it closed. Both now happen in the background. The button pulses once it can hear you, and if the microphone won't open, MindLake says so and ends the conversation.</li>
-<li><strong>A double press to dictate no longer freezes the window (Mac).</strong> When your Mac was slow to say which microphone is in use, MindLake stopped until it answered. It now carries on, and another press or Esc in the meantime calls the dictation off.</li>
-<li><strong>Notes kept in step with a code folder are safer (Mac).</strong> If a note changes on your iPhone, or while you type, at the same moment as its file in the folder, MindLake now waits or asks you instead of letting one side write over the other. When it does ask, your choice is only written if neither version has changed since you were shown them.</li>
-<li><strong>Press Record before the call starts (Mac).</strong> MindLake now listens for the other side from the moment you press Record. Before, it only got going once your Mac played its first sound: until then the recording bar said the call's sound was missing, and if the call stayed quiet for more than ten minutes, only your side was recorded.</li>
-<li><strong>Lists edited in a spreadsheet on Windows open properly.</strong> Saving a list's file from a Windows spreadsheet and syncing it back could leave the list empty or squashed into one row on your Mac and iPhone. Its rows now come back as they should, and so do files like that when you import them. A cell with a line break pasted from Windows also stays whole when you open a list in a spreadsheet.</li>
-<li><strong>A backslash in a code block no longer closes MindLake (Mac and iPhone).</strong> With a code block at the end of a note that you hadn't closed yet, typing a backslash inside quotes could crash the app, and so could opening that note again. On the Mac, a chat reply with code in it could do the same. All of these now carry on as normal.</li>
-</ul>
-<h3>1.0.67 · Known voices everywhere</h3>
-<h4>Added</h4>
-<ul>
-<li><strong>Keep background AI to the charger (Mac).</strong> A new switch in Settings ▸ AI, on by default: on battery, or while your Mac is running hot, the AI that works on your Mac by itself (titles, tags, filing, new words, speaker names, summaries of new recordings and reading your sources) waits until you plug in. Anything you ask for yourself still runs, and AI in the cloud carries on.</li>
-<li><strong>Known voices on all your devices.</strong> People you name in a transcript are now recognised on your other Macs and your iPhone too, so recordings made on your iPhone come back with names instead of Speaker 1 and Speaker 2. Voices travel only in iCloud Keychain, encrypted end to end, and are never written into your notes. Forgetting someone, or everyone, in Settings ▸ Known voices forgets them on every device.</li>
-</ul>
-<h4>Changed</h4>
-<ul>
-<li><strong>Organise shows the lake while it writes up (Mac).</strong> The lake moves beside the line while notes are being written up and holds still once they are done. After one note is written up, click its name to open it, and Back brings you straight back to Organise.</li>
-</ul>
-<h4>Fixed</h4>
-<ul>
-<li><strong>MindLake stays responsive when your Mac is short of memory (Mac).</strong> Automatic titles, tags and filing no longer load the AI model that runs on your Mac while memory is tight; that note simply goes without them. And checking a code folder mirrored into your vault no longer freezes the app while the disk is busy.</li>
-</ul>
-<h3>1.0.66 · The model in Settings</h3>
-<h4>Added</h4>
-<ul>
-<li><strong>Move between meetings booked for the same time, from the notch (Mac).</strong> When two or more meetings start together, the meeting card shows 1/2 with arrows either side. The one showing is the one Record, Join and Skip act on, in the card, in the notch's band and on the meeting pill. The same meeting sitting in two of your calendars counts once.</li>
-<li><strong>See whether the best transcription model is on your iPhone, and download it from Settings (iPhone).</strong> Settings ▸ Transcription now says when the best model is on the phone, or gives you a Download button with progress, instead of only asking after a recording. The download carries on if you close Settings.</li>
-</ul>
-<h3>1.0.65 · Summaries closed up</h3>
-<h4>Changed</h4>
-<ul>
-<li><strong>Summaries put text straight under their headings too (Mac and iPhone).</strong> A recording's write-up now starts its Summary and Your notes on the line right under each heading, like every other section, and a note summarised again loses the old empty line. Mini podcast notes read the same way.</li>
-</ul>
-<h3>1.0.64 · Find people</h3>
-<h4>Changed</h4>
-<ul>
-<li><strong>The library opens at once from the Dock (Mac).</strong> When MindLake starts in the menu bar, the first click now brings the window up straight away, with the logo drawing itself while your notes load, and the library is ready a little sooner.</li>
-<li><strong>Known voices get better with use (Mac).</strong> Naming a speaker now teaches MindLake their voice, including speakers it missed the first time and recordings made on your other Mac, and a voice it recognises with confidence grows stronger on its own. Renaming or resetting a speaker takes that recording back out of the wrong person's voice.</li>
-<li><strong>People are recognised across recordings far more often (Mac).</strong> Every speaker's voice now comes from the same full listen MindLake uses when it transcribes, so someone named once is picked up in later recordings much more reliably. A speaker label that turns out to hold two people is never used to learn a voice, so one person's voice can't get mixed into another's.</li>
-<li><strong>Text sits straight under its heading when the AI writes (Mac and iPhone).</strong> Write-ups, clean-ups and anything else the chat writes into a note now put the first line straight under each heading, with no empty line between them. Notes you type yourself are left as they are.</li>
-</ul>
-<h4>Added</h4>
-<ul>
-<li><strong>Find people (Mac).</strong> A new Organise job listens back through your older recordings, learns the voices of the people you've already named in them, and offers a name for every speaker it now recognises. Nothing in a note changes until you press Name, and "Not Them" stops a name being offered again.</li>
-</ul>
-<h4>Fixed</h4>
-<ul>
-<li><strong>Screenshots no longer creep up memory (Mac).</strong> With "copy to the clipboard as well" on, every area capture used to leave a few megabytes behind, so MindLake grew the more you captured. It now stays flat, and pasting a capture works as before.</li>
-<li><strong>Copying from markup no longer creeps up memory (Mac).</strong> Every ⌘C in the markup window used to leave around 30 MB behind for a full-screen shot, so MindLake grew the more you copied. It now stays flat, and the copy pastes everywhere as before.</li>
-<li><strong>Lighter while you are away (Mac).</strong> MindLake now lets go of the chat's voice, the word timings of recordings you opened a while ago and what it read off your source files once you have not used them for five minutes, which gives back several hundred megabytes once the voice has spoken. The first spoken reply after a break takes a second or so longer to start. Pulling key frames from a long video also takes about half the memory it did.</li>
-<li><strong>The caret stays put on an empty line (Mac).</strong> Clicking anywhere on an empty line now puts the caret on it, instead of sometimes jumping to the heading below at heading size, and the caret on an empty line sits exactly where your first letter will appear.</li>
-</ul>
-<h3>1.0.63 · List numbers line up</h3>
-<h4>Fixed</h4>
-<ul>
-<li><strong>List numbers line up neatly (Mac and iPhone).</strong> Every digit in a numbered list now takes the same width, so a "1." sits squarely above a "2." instead of looking pushed in.</li>
-</ul>
-<h3>1.0.62 · Your iPhone writes notes the Mac's way</h3>
-<h4>Changed</h4>
-<ul>
-<li><strong>Opens faster, uses less memory (Mac).</strong> MindLake now reads a recording's word timings only when you open that recording, so your library loads up to twice as fast with far less held in memory. The first launch after updating takes a moment longer while it moves them, once.</li>
-<li><strong>Easier on the battery (Mac).</strong> Background work such as getting notes ready for search and making thumbnails slows down on battery and waits while Low Power Mode is on, and Settings says when it is waiting. Left open and idle, MindLake also wakes your Mac far less often.</li>
-</ul>
-<h4>Fixed</h4>
-<ul>
-<li><strong>Numbered lists line up with bullets and checkboxes (Mac).</strong> A list's "1." now sits in the same column as the dots and boxes around it, instead of off to the right beside the text.</li>
-<li><strong>Your iPhone respects a note's recording.</strong> A note recorded on the Mac no longer looks empty on the iPhone: it doesn't offer Record on it, never replaces its transcript, and never writes over its audio. A new take always gets a file of its own, and the Mac now picks up takes left for it.</li>
-<li><strong>Rename or move a note on iPhone and everything follows.</strong> Its recording keeps its name beside it, and links to it in your other notes change to the new title, as on the Mac.</li>
-<li><strong>One title per note.</strong> The iPhone now takes a note's title from its heading, as the Mac does, so notes no longer show their title twice or get renamed back and forth between your devices, and file names follow one rule on every device.</li>
-<li><strong>Meeting notes stay with their meeting on iPhone.</strong> Saving a note on the iPhone keeps its link to the calendar event, so the Schedule finds it and recording the meeting no longer makes a second note.</li>
-<li><strong>True edit times.</strong> Pinning, moving or ticking a task on the iPhone no longer stamps the note with the time your iPhone first read it.</li>
-<li><strong>Templates in any folder.</strong> The template folder you choose on the Mac is saved with your notes, so the iPhone finds your templates there and never offers to turn them into notes.</li>
-<li><strong>~Folder works on iPhone.</strong> A task added with ~Clients, typed or by voice, goes into that folder's task note, as on the Mac, instead of the Tasks Inbox.</li>
-<li><strong>Ticking a task ticks only its own box (Mac).</strong> A task whose words hold a "[ ]" no longer has those ticked too.</li>
-</ul>
-<h3>1.0.61 · Maths offline, assistants stay in your notes</h3>
-<h4>Changed</h4>
-<ul>
-<li><strong>Assistants ask before they leave your notes (Mac).</strong> With Apply automatically on, a connected assistant still asks you before it changes, deletes or moves anything outside your vault, in your saved chats or sources, or in a hidden settings file, before it reads a file elsewhere on your Mac, and before it uses a tool MindLake doesn't recognise or changes its own approval setting. Edits to your notes still apply on their own.</li>
-<li><strong>Maths works offline (Mac and iPhone).</strong> Block maths now renders with no connection, and nothing is fetched from the web to draw it.</li>
-<li><strong>Safer diagrams (Mac and iPhone).</strong> The diagram drawing built into MindLake is updated with the latest safety fixes.</li>
-<li><strong>A calmer, truer Organise (Mac).</strong> The number beside Organise in the sidebar now counts notes with something to do, once each, and leaves orphan notes out, so it no longer reads in the thousands. It also stays put after you open MindLake instead of jumping a few seconds later.</li>
-<li><strong>Fewer orphans that aren't (Mac).</strong> Orphan notes leaves out notes built around a file (a recording, a picture, a saved clip) and notes already in a pile of scribbles, so the list is the writing that really sits alone.</li>
-<li><strong>Write up skips saved clips (Mac).</strong> Reference and Media notes keep their transcript as it is and are no longer offered for a write-up.</li>
-<li><strong>Jobs in the order you'd do them (Mac).</strong> The job wheel now runs Transcribe, Empty recordings, Write up, File the Inbox, Link people, the tag jobs, Change type, Collect scribbles, then Orphan notes last. When every job is done, the page says so for every job, not just recordings.</li>
-<li><strong>Organise guides you, simply (Mac).</strong> The bar above the timeline is now one short line that says what to do, with one button: Go Through Them on a job, Start on All, and Next Job when a job is done, so you move through the jobs in order. When everything is done it says so. Do All, the worked example and Help sit in the button's small menu.</li>
-<li><strong>Undo for Organise (Mac).</strong> After you change a note's type, file it, link a person, add tags, tag a picture or file, or collect scribbles, the bar says what changed, with Undo, for a few seconds. Do All gets one Undo for the lot.</li>
-</ul>
-<h4>Fixed</h4>
-<ul>
-<li><strong>Block maths shows whole (Mac and iPhone).</strong> A formula no longer loses its bottom edge, and no second plain copy shows under it.</li>
-<li><strong>Exported pages keep only safe links (Mac).</strong> Saving a note as a web page or PDF keeps web and email links, and turns any other kind of link into plain text.</li>
-<li><strong>The graph keeps its count (Mac).</strong> Leaving the graph and coming back no longer shows "0 notes · 0 links" at the top; it shows your real number of notes, links and people, on the Storage view too.</li>
-<li><strong>Organise no longer calls a one-to-one an Idea (Mac).</strong> Change type left a Meeting alone only when it named two or more people, so a call with one person, or a note you had just tagged with Link people, was offered as "your own thinking, no people". A Meeting with anyone in it now stays a Meeting.</li>
-<li><strong>Calls record everyone from the first one (Mac).</strong> The welcome now asks for System Audio Recording beside the microphone, so macOS no longer stops you mid-call to ask, and MindLake no longer freezes while that question is on screen. Settings ▸ Permissions shows whether it is on, with a button to switch it on. If it is off, MindLake records your side of the call and, once people are talking, tells you within about 30 seconds that it can't hear the other side and how to fix it.</li>
-<li><strong>Organise knows an empty note when it sees one (Mac).</strong> The note's title counted as writing, so a bare recording said "You wrote notes alongside it", a transcript with nothing beside it said "You have written in the note", and notes holding only a title filled Orphan notes. Cards now say when a note is still empty, empty notes come first, and they are no longer listed as orphans.</li>
-</ul>
-<h3>1.0.60 · Ready for App Store review</h3>
-<h4>Changed</h4>
-<ul>
-<li><strong>iPhone widgets tell the App Store what they store.</strong> The widgets now carry their own privacy details, as App Store review asks: they keep only which month the Today widget shows, on your phone, and collect nothing. Nothing you see changes.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake-1.0.69.zip" length="93391078" type="application/octet-stream" sparkle:edSignature="Wsy1B5UC+GM+cq42GOx+Bs2AlowHxScSdt51ncSe6GlvQvOsw0HiiCMarGjVMddrKOh0P2l3DVHYv3hByS7PBA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake191-181.delta" sparkle:deltaFrom="181" length="16141934" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6tchvBBiNoq1xo25+t+nqzJ24QkjDCxQYwfbExqpf3ZIKfh8TVsEZdNlJf0e1FVU8xu3OzcGdVyimpkVjp7XDQ=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake191-158.delta" sparkle:deltaFrom="158" length="44867514" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="M1Bk7fqfDHyj8IxxI3+UaXKKSP1zRXbAa5RrmyMyCeu50SABGn0WiRC3Ekpsb5vizOyhy3nNyEQ40hzLbiMBBQ=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake191-144.delta" sparkle:deltaFrom="144" length="45285838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="v360HACdlrUniVFIaeZkr5fAPgfAN+3ETxJ1CAnPr5w+z61JEzibnVq3bl58o/8rsLQI1LBFgpHKNNX6zLpHDA=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake191-139.delta" sparkle:deltaFrom="139" length="45490826" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wZqnEL4BimGQ1Nlj+s2CnGpmtOZs5BNP9yxJx27KCCMvWRJBe4rJzZMPSPh/r/H4iX0bSxyFNomXYMpaAgjqBg=="/>
-                <enclosure url="https://github.com/GoodAnalysis/mindlake-releases/releases/download/updates/Mindlake191-138.delta" sparkle:deltaFrom="138" length="45590974" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="llpzThN1if8CK5sG7Rq6c3fS55jZk2la0UD9eSBOdYQq20bN6NX4kYaJgGHsTtge7XGnN2WLjvwBvPOlpFWrDg=="/>
             </sparkle:deltas>
         </item>
     </channel>
